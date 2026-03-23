@@ -1,0 +1,38 @@
+
+Elf file type is DYN (Position-Independent Executable file)
+Entry point 0xa847
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000004110 0x0000000000004110  R      0x1000
+  LOAD           0x0000000000005000 0x0000000000005000 0x0000000000005000
+                 0x0000000000071883 0x0000000000071883  R E    0x1000
+  LOAD           0x0000000000077000 0x0000000000077000 0x0000000000077000
+                 0x000000000000e330 0x000000000000e330  R      0x1000
+  LOAD           0x0000000000085448 0x0000000000086448 0x0000000000086448
+                 0x00000000000096cc 0x000000000000af18  RW     0x1000
+  DYNAMIC        0x000000000008d660 0x000000000008e660 0x000000000008e660
+                 0x0000000000000190 0x0000000000000190  RW     0x8
+  TLS            0x000000000008b8b0 0x000000000008c8b0 0x000000000008c8b0
+                 0x0000000000000020 0x0000000000000050  R      0x8
+  GNU_EH_FRAME   0x0000000000082158 0x0000000000082158 0x0000000000082158
+                 0x000000000000131c 0x000000000000131c  R      0x4
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x10
+  GNU_RELRO      0x0000000000085448 0x0000000000086448 0x0000000000086448
+                 0x0000000000008bb8 0x0000000000008bb8  R      0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .hash .gnu.hash .dynsym .dynstr .rela.dyn 
+   01     .init .plt .plt.got .text .fini 
+   02     .rodata .eh_frame_hdr .gcc_except_table 
+   03     .eh_frame .tdata .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   04     .dynamic 
+   05     .tdata .tbss 
+   06     .eh_frame_hdr 
+   07     
+   08     .eh_frame .tdata .init_array .fini_array .data.rel.ro .dynamic .got 

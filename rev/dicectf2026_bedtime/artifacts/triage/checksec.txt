@@ -1,0 +1,7 @@
+[!] Did not find any GOT entries
+[*] '/home/al/Downloads/CTF/dicectf2026/rev/bedtime/bedtime'
+    Arch:       amd64-64-little
+    RELRO:      Full RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        PIE enabled

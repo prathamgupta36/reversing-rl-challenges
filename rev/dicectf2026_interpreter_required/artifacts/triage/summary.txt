@@ -1,0 +1,7 @@
+timestamp: 2026-03-07T17:42:07Z
+binary: /home/al/Downloads/CTF/dicectf2026/rev/interpreter/work/interpreter
+sha256: c2a7157dc522498985f481b9026a40fcffb1a35c014841e9f0170ca6357d2735
+sha1: 11b9e9e448abff1559fc6ca3deee894e62824a07
+md5: 73e03fee471231444ecead663ea0d91c
+---
+/home/al/Downloads/CTF/dicectf2026/rev/interpreter/work/interpreter: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=519373193e5cd1638214fdfabb8b7520fb9715b4, for GNU/Linux 3.2.0, stripped

@@ -1,0 +1,7 @@
+timestamp: 2026-03-21T01:09:01Z
+binary: /home/al/Downloads/CTF/tamuctf2026_bot/rev/challenge7/work/challenge7/challenge7
+sha256: bf215846d58494c9d83691b15cbf169fad8136aa8d4e1abc06414c29bb9fede9
+sha1: 71136aaba287b18818ce6db753157f94a9d6b601
+md5: fb256918120efebafd12f3cf544857c0
+---
+/home/al/Downloads/CTF/tamuctf2026_bot/rev/challenge7/work/challenge7/challenge7: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=a5fef905ae7fd2769df9bd317c23d7bda57a6573, for GNU/Linux 3.2.0, stripped

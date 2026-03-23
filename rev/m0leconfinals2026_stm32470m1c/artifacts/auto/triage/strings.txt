@@ -1,0 +1,205 @@
+!d	!B
+!Fhb
+,b h
+iEvAj
+OwUwW
+	5	j	
+ F k 
+!;!n!
+"0"c"
+#3#h#
+#($]$
+$-%`%
+%"&U&
+(?(t(
+)D)w)
+*9*l*
+*	+<+q+
++1,f,
+-6-i-
+-+.^.
+../c/
+/#0X0
+0(1[1
+3E3z3
+4K4q4
+5G5m5
+6C6x6
+8 9V9
+;$<Y<
+< =U=
+=+>a>
+>'?]?
+?#@Y@
+@/AUA
+A+B`B
+C6ClC
+C2DhD
+E>EdE
+F:FoF
+G6GkG
+HAHwH
+I=IsI
+J9JoJ
+KEKkK
+K1LgL
+M=MrM
+N9NnN
+N5OjO
+P@PvP
+Q<QrQ
+RHR}R
+SDSyS
+U<UqU
+VGV}V
+WCWyW
+XOXuX
+Y;YqY
+ZGZ|Z
+[C[x[
+\?\t\
+^F^|^
+_B_x_
+_	`>`t`
+bFb{b
+cBcwc
+d>dsd
+fEf{f
+h#iXi
+k&l\l
+l"mXm
+m.ncn
+n*o_o
+p&p[p
+p1qgq
+q-rcr
+s9sns
+t1tet
+u(u\u
+u.vcv
+w5w@
+`h)F
+$PY`O
+-PY`O
+.PY`O
+/PY`O
+0PY`O
+1PY`
+;P@ 
+!ZF+F
+0F!F
+"BbO
+"(FIF
+`H`	
+$!(F$$
+"@h@z
+d"XE
+<cIF
+TsHF
+iF(F
+Gqh(F
+  `_
+0F!F*F
+0F)F"F
+"i(FIF
+"i(FIF
+E)FZF F
+h F1FRF
+`PF)F
+*iPF0!
+*iHF1F
+HF)FZF
+*iHF1F
+dsEO
+"&F	.
+:kCd%[
+`FrF
+DAFJF
+hh"F
+DAFJF
+hh"F
+@hpG
+oF	 
+nh,h
+(F!F
+#[		
+M"SCA
+uF\F
+7G*N
+`Jh"
+ (`h`
+`hip
+`h)F
+ (aha
+ahhp
+`h)F
+0i!h
+  `N
+40F!F
+(F!F
+#(F!F
+0jFU
+ KxjDkD
+KhC`
+rF`F
+_exup
+[cE>
+oNxVp
++CK`
+assertion `left 
+ right` failed: 
+  left: 
+ right: 
+src/main.rs
+/rustc/f134bbc78dac04a17324341a8d4a15a6930d81a7/library/core/src/fmt/num.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/static_cell-2.1.1/src/lib.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-stm32-0.5.0/src/dma/mod.rs
+slice index starts at 
+ but ends at 
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-stm32-0.5.0/src/rcc/f247.rs
+ index out of bounds: the len is 
+ but the index is 
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/stm32-metapac-19.0.0/src/chips/stm32f401re/../../peripherals/dma_v2.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/defmt-rtt-1.1.0/src/channel.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/defmt-1.0.1/src/lib.rs
+range end index 
+" out of range for slice of length 
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-stm32-0.5.0/src/time_driver.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embedded-io-async-0.7.0/src/lib.rs
+range start index 
+" out of range for slice of length 
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-stm32-0.5.0/src/usart/buffered.rs
+/home/zeph/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/defmt-rtt-1.1.0/src/lib.rs
+Failed to initialize buffered USART1_RX on PA10
+Failed to parse UUID string
+Invalid UUID
+called `Result::unwrap()` on an `Err` value`StaticCell` is already full, it can't be initialized twice.
+BaudrateTooLowBaudrateTooHigh
+RxOrTxNotEnabled
+DataParityNotSupported
+called `Option::unwrap()` on a `None` value==00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899`async fn` resumed after completionpanicked at :
+falseTIM9trueRefCell already borrowed
+explicit panic
+defmt logger taken reentrantly
+defmt release out of context
+Busy - Too many instances of this task are already running. Check the `pool_size` attribute of the task.
+assertion failed: n < 8usize
+pclk2pclk2_timUSART1
+defmt
+SEGGER RTT
+GCC: (Arch Repository) 14.2.0
+Linker: LLD 21.1.8 (/checkout/src/llvm-project/llvm 00d23d10dc48c6bb9d57ba96d4a748d85d77d0c7)
+rustc version 1.95.0-nightly (f134bbc78 2026-01-24)
+aeabi
+C2.09
+.shstrtab
+.vector_table
+.text
+.rodata
+.data
+.gnu.sgstubs
+.bss
+.uninit
+.defmt
+.comment
+.ARM.attributes

@@ -1,0 +1,12 @@
+summary.txt
+strings.txt
+checksec.txt (if available)
+readelf_header.txt
+readelf_sections.txt
+readelf_segments.txt
+symbols.txt
+dynamic.txt
+imports.txt
+disasm_head.txt
+r2_info.txt (if available)
+r2_functions.txt (if available)

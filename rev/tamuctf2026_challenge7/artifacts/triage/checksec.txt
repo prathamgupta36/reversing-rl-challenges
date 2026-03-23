@@ -1,0 +1,6 @@
+[*] '/home/al/Downloads/CTF/tamuctf2026_bot/rev/challenge7/work/challenge7/challenge7'
+    Arch:       amd64-64-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        PIE enabled

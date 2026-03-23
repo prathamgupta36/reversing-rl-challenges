@@ -1,0 +1,7 @@
+timestamp: 2026-03-14T08:46:57Z
+binary: /home/al/Downloads/CTF/tkbctf5_2026/rev/simple-crackme/simple-crackme/simple-crackme
+sha256: d0fbfacf5507f22c357df11191c46590c6fe945b611cf34f8d4e5676f4f0ee2b
+sha1: 86320cb0dec8c1d6c267ac6d0f7016ee43c5d35b
+md5: 742c42433bf383283169368f5ef11e43
+---
+/home/al/Downloads/CTF/tkbctf5_2026/rev/simple-crackme/simple-crackme/simple-crackme: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=b1763a502996e32044fc69fc62301051659b7d66, for GNU/Linux 3.2.0, stripped

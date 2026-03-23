@@ -1,0 +1,63 @@
+Warning: run r2 with -e bin.cache=true to fix relocations in disassembly
+arch     x86
+baddr    0x0
+binsz    584737
+bintype  elf
+bits     64
+canary   false
+class    ELF64
+compiler GCC: (GNU) 9.4.0 rustc version 1.94.0 (4a4ef493e 2026-03-02)
+crypto   false
+endian   little
+havecode true
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      true
+relocs   false
+relro    full
+rpath    NONE
+sanitize false
+static   true
+stripped true
+subsys   linux
+va       true
+[Imports]
+nth vaddr bind type lib name
+――――――――――――――――――――――――――――
+
+[Sections]
+
+nth paddr          size vaddr         vsize perm name
+―――――――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x00000000      0x0 0x00000000      0x0 ---- 
+1   0x00000238      0xc 0x00000238      0xc -r-- .hash
+2   0x00000248     0x1c 0x00000248     0x1c -r-- .gnu.hash
+3   0x00000268     0x18 0x00000268     0x18 -r-- .dynsym
+4   0x00000280      0x1 0x00000280      0x1 -r-- .dynstr
+5   0x00000288   0x3e88 0x00000288   0x3e88 -r-- .rela.dyn
+6   0x00005000      0x3 0x00005000      0x3 -r-x .init
+7   0x00005010     0x10 0x00005010     0x10 -r-x .plt
+8   0x00005020     0x18 0x00005020     0x18 -r-x .plt.got
+9   0x00005040  0x71840 0x00005040  0x71840 -r-x .text
+10  0x00076880      0x3 0x00076880      0x3 -r-x .fini
+11  0x00077000   0xb158 0x00077000   0xb158 -r-- .rodata
+12  0x00082158   0x131c 0x00082158   0x131c -r-- .eh_frame_hdr
+13  0x00083474   0x1ebc 0x00083474   0x1ebc -r-- .gcc_except_table
+14  0x00085448   0x6468 0x00086448   0x6468 -rw- .eh_frame
+15  0x0008b8b0     0x20 0x0008c8b0     0x20 -rw- .tdata
+16  0x0008b8d0      0x0 0x0008c8d0     0x30 -rw- .tbss
+17  0x0008b8d0      0x8 0x0008c8d0      0x8 -rw- .init_array
+18  0x0008b8d8      0x8 0x0008c8d8      0x8 -rw- .fini_array
+19  0x0008b8e0   0x1d80 0x0008c8e0   0x1d80 -rw- .data.rel.ro
+20  0x0008d660    0x190 0x0008e660    0x190 -rw- .dynamic
+21  0x0008d7f0    0x810 0x0008e7f0    0x810 -rw- .got
+22  0x0008e000    0xb14 0x0008f000    0xb14 -rw- .data
+23  0x0008eb14      0x0 0x0008fb20   0x1840 -rw- .bss
+24  0x0008eb14     0x3d 0x00000000     0x3d ---- .comment
+25  0x0008eb51     0xd0 0x00000000     0xd0 ---- .shstrtab
+

@@ -1,0 +1,31 @@
+Warning: run r2 with -e bin.cache=true to fix relocations in disassembly
+[2K0x00002a60    1 34           entry0
+0x00002030    1 6            sym.imp.getenv
+0x00002040    1 6            sym.imp.dl_iterate_phdr
+0x00002050    1 6            sym.imp.free
+0x00002060    1 6            sym.imp.puts
+0x00002070    1 6            sym.imp.fread
+0x00002080    1 6            sym.imp.fclose
+0x00002090    1 6            sym.imp.mmap
+0x000020a0    1 6            sym.imp.printf
+0x000020b0    1 6            sym.imp.strcspn
+0x000020c0    1 6            sym.imp.memcmp
+0x000020d0    1 6            sym.imp.fgets
+0x000020e0    1 6            sym.imp.calloc
+0x000020f0    1 6            sym.imp.strcmp
+0x00002100    1 6            sym.imp.malloc
+0x00002110    1 6            sym.imp.fflush
+0x00002120    1 6            sym.imp.fseek
+0x00002130    1 6            sym.imp.munmap
+0x00002140    1 6            sym.imp.memmove
+0x00002150    1 6            sym.imp.fopen
+0x00002160    1 6            sym.imp.strtoul
+0x00002170    1 6            sym.imp.__cxa_finalize
+0x00002b40    5 137  -> 60   entry.init0
+0x00002b00    5 57   -> 54   entry.fini0
+0x00002a90    4 41   -> 34   fcn.00002a90
+0x000032d0   26 584  -> 567  fcn.000032d0
+0x00003220    7 175  -> 165  fcn.00003220
+0x00002b50    6 1031 -> 1024 fcn.00002b50
+0x00003010   28 524  -> 498  fcn.00003010
+0x00002fa0    9 107  -> 102  fcn.00002fa0

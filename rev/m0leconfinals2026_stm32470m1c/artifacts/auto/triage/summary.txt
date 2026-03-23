@@ -1,0 +1,7 @@
+timestamp: 2026-03-19T22:49:05Z
+binary: /home/al/Downloads/CTF/m0leconfinals2026/rev/STM32470M1C/prototype
+sha256: 8d02b9c0343b9f82385623879bc94abc898a93212d74cee72a4c7614e0d089ed
+sha1: 42676c15a24c23195386a214585395c3f317470c
+md5: 3fc5739040fc5a15c4981f269ed74fb5
+---
+/home/al/Downloads/CTF/m0leconfinals2026/rev/STM32470M1C/prototype: ELF 32-bit LSB executable, ARM, EABI5 version 1 (GNU/Linux), statically linked, stripped

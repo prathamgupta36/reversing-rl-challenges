@@ -1,0 +1,6 @@
+[*] '/home/al/Downloads/CTF/m0leconfinals2026/rev/STM32470M1C/prototype'
+    Arch:       arm-32-little
+    RELRO:      No RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x8000000)

@@ -1,0 +1,419 @@
+
+/home/al/Downloads/CTF/tkbctf5_2026/rev/simple-crackme/simple-crackme/simple-crackme:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000401000 <.init>:
+  401000:	f3 0f 1e fa          	endbr64
+  401004:	48 83 ec 08          	sub    rsp,0x8
+  401008:	48 8b 05 d1 2f 00 00 	mov    rax,QWORD PTR [rip+0x2fd1]        # 403fe0 <perror@plt+0x2e60>
+  40100f:	48 85 c0             	test   rax,rax
+  401012:	74 02                	je     401016 <fopen@plt-0xca>
+  401014:	ff d0                	call   rax
+  401016:	48 83 c4 08          	add    rsp,0x8
+  40101a:	c3                   	ret
+
+Disassembly of section .plt:
+
+0000000000401020 <.plt>:
+  401020:	ff 35 ca 2f 00 00    	push   QWORD PTR [rip+0x2fca]        # 403ff0 <perror@plt+0x2e70>
+  401026:	ff 25 cc 2f 00 00    	jmp    QWORD PTR [rip+0x2fcc]        # 403ff8 <perror@plt+0x2e78>
+  40102c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  401030:	f3 0f 1e fa          	endbr64
+  401034:	68 00 00 00 00       	push   0x0
+  401039:	e9 e2 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40103e:	66 90                	xchg   ax,ax
+  401040:	f3 0f 1e fa          	endbr64
+  401044:	68 01 00 00 00       	push   0x1
+  401049:	e9 d2 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40104e:	66 90                	xchg   ax,ax
+  401050:	f3 0f 1e fa          	endbr64
+  401054:	68 02 00 00 00       	push   0x2
+  401059:	e9 c2 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40105e:	66 90                	xchg   ax,ax
+  401060:	f3 0f 1e fa          	endbr64
+  401064:	68 03 00 00 00       	push   0x3
+  401069:	e9 b2 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40106e:	66 90                	xchg   ax,ax
+  401070:	f3 0f 1e fa          	endbr64
+  401074:	68 04 00 00 00       	push   0x4
+  401079:	e9 a2 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40107e:	66 90                	xchg   ax,ax
+  401080:	f3 0f 1e fa          	endbr64
+  401084:	68 05 00 00 00       	push   0x5
+  401089:	e9 92 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40108e:	66 90                	xchg   ax,ax
+  401090:	f3 0f 1e fa          	endbr64
+  401094:	68 06 00 00 00       	push   0x6
+  401099:	e9 82 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  40109e:	66 90                	xchg   ax,ax
+  4010a0:	f3 0f 1e fa          	endbr64
+  4010a4:	68 07 00 00 00       	push   0x7
+  4010a9:	e9 72 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  4010ae:	66 90                	xchg   ax,ax
+  4010b0:	f3 0f 1e fa          	endbr64
+  4010b4:	68 08 00 00 00       	push   0x8
+  4010b9:	e9 62 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  4010be:	66 90                	xchg   ax,ax
+  4010c0:	f3 0f 1e fa          	endbr64
+  4010c4:	68 09 00 00 00       	push   0x9
+  4010c9:	e9 52 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  4010ce:	66 90                	xchg   ax,ax
+  4010d0:	f3 0f 1e fa          	endbr64
+  4010d4:	68 0a 00 00 00       	push   0xa
+  4010d9:	e9 42 ff ff ff       	jmp    401020 <fopen@plt-0xc0>
+  4010de:	66 90                	xchg   ax,ax
+
+Disassembly of section .plt.sec:
+
+00000000004010e0 <fopen@plt>:
+  4010e0:	f3 0f 1e fa          	endbr64
+  4010e4:	ff 25 16 2f 00 00    	jmp    QWORD PTR [rip+0x2f16]        # 404000 <perror@plt+0x2e80>
+  4010ea:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+00000000004010f0 <puts@plt>:
+  4010f0:	f3 0f 1e fa          	endbr64
+  4010f4:	ff 25 0e 2f 00 00    	jmp    QWORD PTR [rip+0x2f0e]        # 404008 <perror@plt+0x2e88>
+  4010fa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401100 <fclose@plt>:
+  401100:	f3 0f 1e fa          	endbr64
+  401104:	ff 25 06 2f 00 00    	jmp    QWORD PTR [rip+0x2f06]        # 404010 <perror@plt+0x2e90>
+  40110a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401110 <strlen@plt>:
+  401110:	f3 0f 1e fa          	endbr64
+  401114:	ff 25 fe 2e 00 00    	jmp    QWORD PTR [rip+0x2efe]        # 404018 <perror@plt+0x2e98>
+  40111a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401120 <__stack_chk_fail@plt>:
+  401120:	f3 0f 1e fa          	endbr64
+  401124:	ff 25 f6 2e 00 00    	jmp    QWORD PTR [rip+0x2ef6]        # 404020 <perror@plt+0x2ea0>
+  40112a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401130 <strcspn@plt>:
+  401130:	f3 0f 1e fa          	endbr64
+  401134:	ff 25 ee 2e 00 00    	jmp    QWORD PTR [rip+0x2eee]        # 404028 <perror@plt+0x2ea8>
+  40113a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401140 <fgets@plt>:
+  401140:	f3 0f 1e fa          	endbr64
+  401144:	ff 25 e6 2e 00 00    	jmp    QWORD PTR [rip+0x2ee6]        # 404030 <perror@plt+0x2eb0>
+  40114a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401150 <syscall@plt>:
+  401150:	f3 0f 1e fa          	endbr64
+  401154:	ff 25 de 2e 00 00    	jmp    QWORD PTR [rip+0x2ede]        # 404038 <perror@plt+0x2eb8>
+  40115a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401160 <access@plt>:
+  401160:	f3 0f 1e fa          	endbr64
+  401164:	ff 25 d6 2e 00 00    	jmp    QWORD PTR [rip+0x2ed6]        # 404040 <perror@plt+0x2ec0>
+  40116a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401170 <fopencookie@plt>:
+  401170:	f3 0f 1e fa          	endbr64
+  401174:	ff 25 ce 2e 00 00    	jmp    QWORD PTR [rip+0x2ece]        # 404048 <perror@plt+0x2ec8>
+  40117a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000401180 <perror@plt>:
+  401180:	f3 0f 1e fa          	endbr64
+  401184:	ff 25 c6 2e 00 00    	jmp    QWORD PTR [rip+0x2ec6]        # 404050 <perror@plt+0x2ed0>
+  40118a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+Disassembly of section .text:
+
+0000000000401190 <.text>:
+  401190:	f3 0f 1e fa          	endbr64
+  401194:	31 ed                	xor    ebp,ebp
+  401196:	49 89 d1             	mov    r9,rdx
+  401199:	5e                   	pop    rsi
+  40119a:	48 89 e2             	mov    rdx,rsp
+  40119d:	48 83 e4 f0          	and    rsp,0xfffffffffffffff0
+  4011a1:	50                   	push   rax
+  4011a2:	54                   	push   rsp
+  4011a3:	45 31 c0             	xor    r8d,r8d
+  4011a6:	31 c9                	xor    ecx,ecx
+  4011a8:	48 c7 c7 40 14 40 00 	mov    rdi,0x401440
+  4011af:	ff 15 23 2e 00 00    	call   QWORD PTR [rip+0x2e23]        # 403fd8 <perror@plt+0x2e58>
+  4011b5:	f4                   	hlt
+  4011b6:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  4011bd:	00 00 00 
+  4011c0:	f3 0f 1e fa          	endbr64
+  4011c4:	c3                   	ret
+  4011c5:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  4011cc:	00 00 00 
+  4011cf:	90                   	nop
+  4011d0:	b8 20 41 40 00       	mov    eax,0x404120
+  4011d5:	48 3d 20 41 40 00    	cmp    rax,0x404120
+  4011db:	74 13                	je     4011f0 <perror@plt+0x70>
+  4011dd:	b8 00 00 00 00       	mov    eax,0x0
+  4011e2:	48 85 c0             	test   rax,rax
+  4011e5:	74 09                	je     4011f0 <perror@plt+0x70>
+  4011e7:	bf 20 41 40 00       	mov    edi,0x404120
+  4011ec:	ff e0                	jmp    rax
+  4011ee:	66 90                	xchg   ax,ax
+  4011f0:	c3                   	ret
+  4011f1:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  4011f8:	00 00 00 00 
+  4011fc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  401200:	be 20 41 40 00       	mov    esi,0x404120
+  401205:	48 81 ee 20 41 40 00 	sub    rsi,0x404120
+  40120c:	48 89 f0             	mov    rax,rsi
+  40120f:	48 c1 ee 3f          	shr    rsi,0x3f
+  401213:	48 c1 f8 03          	sar    rax,0x3
+  401217:	48 01 c6             	add    rsi,rax
+  40121a:	48 d1 fe             	sar    rsi,1
+  40121d:	74 11                	je     401230 <perror@plt+0xb0>
+  40121f:	b8 00 00 00 00       	mov    eax,0x0
+  401224:	48 85 c0             	test   rax,rax
+  401227:	74 07                	je     401230 <perror@plt+0xb0>
+  401229:	bf 20 41 40 00       	mov    edi,0x404120
+  40122e:	ff e0                	jmp    rax
+  401230:	c3                   	ret
+  401231:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  401238:	00 00 00 00 
+  40123c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  401240:	f3 0f 1e fa          	endbr64
+  401244:	80 3d d5 2e 00 00 00 	cmp    BYTE PTR [rip+0x2ed5],0x0        # 404120 <perror@plt+0x2fa0>
+  40124b:	75 13                	jne    401260 <perror@plt+0xe0>
+  40124d:	55                   	push   rbp
+  40124e:	48 89 e5             	mov    rbp,rsp
+  401251:	e8 7a ff ff ff       	call   4011d0 <perror@plt+0x50>
+  401256:	c6 05 c3 2e 00 00 01 	mov    BYTE PTR [rip+0x2ec3],0x1        # 404120 <perror@plt+0x2fa0>
+  40125d:	5d                   	pop    rbp
+  40125e:	c3                   	ret
+  40125f:	90                   	nop
+  401260:	c3                   	ret
+  401261:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  401268:	00 00 00 00 
+  40126c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  401270:	f3 0f 1e fa          	endbr64
+  401274:	eb 8a                	jmp    401200 <perror@plt+0x80>
+  401276:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  40127d:	00 00 00 
+  401280:	f3 0f 1e fa          	endbr64
+  401284:	48 85 f6             	test   rsi,rsi
+  401287:	74 41                	je     4012ca <perror@plt+0x14a>
+  401289:	48 01 fe             	add    rsi,rdi
+  40128c:	b8 ff ff ff ff       	mov    eax,0xffffffff
+  401291:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  401298:	0f b6 17             	movzx  edx,BYTE PTR [rdi]
+  40129b:	b9 08 00 00 00       	mov    ecx,0x8
+  4012a0:	31 d0                	xor    eax,edx
+  4012a2:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  4012a8:	89 c2                	mov    edx,eax
+  4012aa:	d1 e8                	shr    eax,1
+  4012ac:	83 e2 01             	and    edx,0x1
+  4012af:	f7 da                	neg    edx
+  4012b1:	81 e2 20 83 b8 ed    	and    edx,0xedb88320
+  4012b7:	31 d0                	xor    eax,edx
+  4012b9:	83 e9 01             	sub    ecx,0x1
+  4012bc:	75 ea                	jne    4012a8 <perror@plt+0x128>
+  4012be:	48 83 c7 01          	add    rdi,0x1
+  4012c2:	48 39 fe             	cmp    rsi,rdi
+  4012c5:	75 d1                	jne    401298 <perror@plt+0x118>
+  4012c7:	f7 d0                	not    eax
+  4012c9:	c3                   	ret
+  4012ca:	31 c0                	xor    eax,eax
+  4012cc:	c3                   	ret
+  4012cd:	0f 1f 00             	nop    DWORD PTR [rax]
+  4012d0:	f3 0f 1e fa          	endbr64
+  4012d4:	41 56                	push   r14
+  4012d6:	41 55                	push   r13
+  4012d8:	41 54                	push   r12
+  4012da:	55                   	push   rbp
+  4012db:	53                   	push   rbx
+  4012dc:	48 89 fb             	mov    rbx,rdi
+  4012df:	48 83 ec 30          	sub    rsp,0x30
+  4012e3:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+  4012ea:	00 00 
+  4012ec:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+  4012f1:	31 c0                	xor    eax,eax
+  4012f3:	e8 18 fe ff ff       	call   401110 <strlen@plt>
+  4012f8:	48 83 f8 20          	cmp    rax,0x20
+  4012fc:	0f 85 0e 01 00 00    	jne    401410 <perror@plt+0x290>
+  401302:	66 0f ef c0          	pxor   xmm0,xmm0
+  401306:	48 89 de             	mov    rsi,rbx
+  401309:	49 89 d8             	mov    r8,rbx
+  40130c:	45 31 c9             	xor    r9d,r9d
+  40130f:	0f 29 04 24          	movaps XMMWORD PTR [rsp],xmm0
+  401313:	49 89 e2             	mov    r10,rsp
+  401316:	0f 29 44 24 10       	movaps XMMWORD PTR [rsp+0x10],xmm0
+  40131b:	4b 8b 3c 0a          	mov    rdi,QWORD PTR [r10+r9*1]
+  40131f:	31 c0                	xor    eax,eax
+  401321:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  401328:	41 0f b6 14 00       	movzx  edx,BYTE PTR [r8+rax*1]
+  40132d:	8d 0c c5 00 00 00 00 	lea    ecx,[rax*8+0x0]
+  401334:	48 83 c0 01          	add    rax,0x1
+  401338:	48 d3 e2             	shl    rdx,cl
+  40133b:	48 09 d7             	or     rdi,rdx
+  40133e:	48 83 f8 08          	cmp    rax,0x8
+  401342:	75 e4                	jne    401328 <perror@plt+0x1a8>
+  401344:	4b 89 3c 0a          	mov    QWORD PTR [r10+r9*1],rdi
+  401348:	49 83 c1 08          	add    r9,0x8
+  40134c:	49 83 c0 08          	add    r8,0x8
+  401350:	49 83 f9 20          	cmp    r9,0x20
+  401354:	75 c5                	jne    40131b <perror@plt+0x19b>
+  401356:	4c 8b 24 24          	mov    r12,QWORD PTR [rsp]
+  40135a:	48 8b 6c 24 08       	mov    rbp,QWORD PTR [rsp+0x8]
+  40135f:	31 d2                	xor    edx,edx
+  401361:	bf 01 00 00 00       	mov    edi,0x1
+  401366:	4c 8b 5c 24 10       	mov    r11,QWORD PTR [rsp+0x10]
+  40136b:	4c 8b 54 24 18       	mov    r10,QWORD PTR [rsp+0x18]
+  401370:	4c 8d 0d 69 2d 00 00 	lea    r9,[rip+0x2d69]        # 4040e0 <perror@plt+0x2f60>
+  401377:	4c 8d 05 22 2d 00 00 	lea    r8,[rip+0x2d22]        # 4040a0 <perror@plt+0x2f20>
+  40137e:	66 90                	xchg   ax,ax
+  401380:	49 8b 04 11          	mov    rax,QWORD PTR [r9+rdx*1]
+  401384:	49 89 c6             	mov    r14,rax
+  401387:	49 89 c5             	mov    r13,rax
+  40138a:	4c 0f af f0          	imul   r14,rax
+  40138e:	4c 0f af ed          	imul   r13,rbp
+  401392:	49 0f af c6          	imul   rax,r14
+  401396:	4c 89 f1             	mov    rcx,r14
+  401399:	49 0f af cb          	imul   rcx,r11
+  40139d:	4d 01 e5             	add    r13,r12
+  4013a0:	49 0f af c2          	imul   rax,r10
+  4013a4:	4c 01 e9             	add    rcx,r13
+  4013a7:	48 01 c8             	add    rax,rcx
+  4013aa:	49 3b 04 10          	cmp    rax,QWORD PTR [r8+rdx*1]
+  4013ae:	0f 94 c0             	sete   al
+  4013b1:	48 83 c2 08          	add    rdx,0x8
+  4013b5:	0f b6 c0             	movzx  eax,al
+  4013b8:	21 c7                	and    edi,eax
+  4013ba:	48 83 fa 40          	cmp    rdx,0x40
+  4013be:	75 c0                	jne    401380 <perror@plt+0x200>
+  4013c0:	85 ff                	test   edi,edi
+  4013c2:	74 4c                	je     401410 <perror@plt+0x290>
+  4013c4:	48 83 c3 20          	add    rbx,0x20
+  4013c8:	ba ff ff ff ff       	mov    edx,0xffffffff
+  4013cd:	0f 1f 00             	nop    DWORD PTR [rax]
+  4013d0:	0f b6 06             	movzx  eax,BYTE PTR [rsi]
+  4013d3:	b9 08 00 00 00       	mov    ecx,0x8
+  4013d8:	31 c2                	xor    edx,eax
+  4013da:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  4013e0:	89 d0                	mov    eax,edx
+  4013e2:	d1 ea                	shr    edx,1
+  4013e4:	83 e0 01             	and    eax,0x1
+  4013e7:	f7 d8                	neg    eax
+  4013e9:	25 20 83 b8 ed       	and    eax,0xedb88320
+  4013ee:	31 c2                	xor    edx,eax
+  4013f0:	83 e9 01             	sub    ecx,0x1
+  4013f3:	75 eb                	jne    4013e0 <perror@plt+0x260>
+  4013f5:	48 83 c6 01          	add    rsi,0x1
+  4013f9:	48 39 f3             	cmp    rbx,rsi
+  4013fc:	75 d2                	jne    4013d0 <perror@plt+0x250>
+  4013fe:	31 c0                	xor    eax,eax
+  401400:	f7 d2                	not    edx
+  401402:	39 15 78 2c 00 00    	cmp    DWORD PTR [rip+0x2c78],edx        # 404080 <perror@plt+0x2f00>
+  401408:	0f 94 c0             	sete   al
+  40140b:	eb 05                	jmp    401412 <perror@plt+0x292>
+  40140d:	0f 1f 00             	nop    DWORD PTR [rax]
+  401410:	31 c0                	xor    eax,eax
+  401412:	48 8b 54 24 28       	mov    rdx,QWORD PTR [rsp+0x28]
+  401417:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+  40141e:	00 00 
+  401420:	75 0d                	jne    40142f <perror@plt+0x2af>
+  401422:	48 83 c4 30          	add    rsp,0x30
+  401426:	5b                   	pop    rbx
+  401427:	5d                   	pop    rbp
+  401428:	41 5c                	pop    r12
+  40142a:	41 5d                	pop    r13
+  40142c:	41 5e                	pop    r14
+  40142e:	c3                   	ret
+  40142f:	e8 ec fc ff ff       	call   401120 <__stack_chk_fail@plt>
+  401434:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  40143b:	00 00 00 00 
+  40143f:	90                   	nop
+  401440:	f3 0f 1e fa          	endbr64
+  401444:	41 54                	push   r12
+  401446:	31 f6                	xor    esi,esi
+  401448:	48 8d 3d b5 0b 00 00 	lea    rdi,[rip+0xbb5]        # 402004 <perror@plt+0xe84>
+  40144f:	55                   	push   rbp
+  401450:	53                   	push   rbx
+  401451:	48 81 ec c0 00 00 00 	sub    rsp,0xc0
+  401458:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+  40145f:	00 00 
+  401461:	48 89 84 24 b8 00 00 	mov    QWORD PTR [rsp+0xb8],rax
+  401468:	00 
+  401469:	31 c0                	xor    eax,eax
+  40146b:	e8 f0 fc ff ff       	call   401160 <access@plt>
+  401470:	85 c0                	test   eax,eax
+  401472:	0f 85 ef 00 00 00    	jne    401567 <perror@plt+0x3e7>
+  401478:	89 c3                	mov    ebx,eax
+  40147a:	c6 44 24 2f 00       	mov    BYTE PTR [rsp+0x2f],0x0
+  40147f:	48 8d 74 24 25       	lea    rsi,[rsp+0x25]
+  401484:	48 b8 66 6c 61 67 2e 	movabs rax,0x7478742e67616c66
+  40148b:	74 78 74 
+  40148e:	48 89 44 24 27       	mov    QWORD PTR [rsp+0x27],rax
+  401493:	48 8d 05 86 02 00 00 	lea    rax,[rip+0x286]        # 401720 <perror@plt+0x5a0>
+  40149a:	48 8d 7c 24 27       	lea    rdi,[rsp+0x27]
+  40149f:	48 83 ec 20          	sub    rsp,0x20
+  4014a3:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+  4014a8:	31 c0                	xor    eax,eax
+  4014aa:	66 c7 44 24 45 72 00 	mov    WORD PTR [rsp+0x45],0x72
+  4014b1:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+  4014b6:	48 89 44 24 30       	mov    QWORD PTR [rsp+0x30],rax
+  4014bb:	48 89 44 24 38       	mov    QWORD PTR [rsp+0x38],rax
+  4014c0:	66 0f 6f 44 24 20    	movdqa xmm0,XMMWORD PTR [rsp+0x20]
+  4014c6:	66 0f 6f 4c 24 30    	movdqa xmm1,XMMWORD PTR [rsp+0x30]
+  4014cc:	0f 11 04 24          	movups XMMWORD PTR [rsp],xmm0
+  4014d0:	0f 11 4c 24 10       	movups XMMWORD PTR [rsp+0x10],xmm1
+  4014d5:	e8 06 fc ff ff       	call   4010e0 <fopen@plt>
+  4014da:	48 83 c4 20          	add    rsp,0x20
+  4014de:	49 89 c4             	mov    r12,rax
+  4014e1:	48 85 c0             	test   rax,rax
+  4014e4:	0f 84 a3 00 00 00    	je     40158d <perror@plt+0x40d>
+  4014ea:	48 8d 6c 24 30       	lea    rbp,[rsp+0x30]
+  4014ef:	48 89 c2             	mov    rdx,rax
+  4014f2:	be 80 00 00 00       	mov    esi,0x80
+  4014f7:	48 89 ef             	mov    rdi,rbp
+  4014fa:	e8 41 fc ff ff       	call   401140 <fgets@plt>
+  4014ff:	48 85 c0             	test   rax,rax
+  401502:	74 7b                	je     40157f <perror@plt+0x3ff>
+  401504:	48 89 ef             	mov    rdi,rbp
+  401507:	48 8d 35 1e 0b 00 00 	lea    rsi,[rip+0xb1e]        # 40202c <perror@plt+0xeac>
+  40150e:	e8 1d fc ff ff       	call   401130 <strcspn@plt>
+  401513:	48 89 ef             	mov    rdi,rbp
+  401516:	c6 44 04 30 00       	mov    BYTE PTR [rsp+rax*1+0x30],0x0
+  40151b:	e8 b0 fd ff ff       	call   4012d0 <perror@plt+0x150>
+  401520:	85 c0                	test   eax,eax
+  401522:	75 35                	jne    401559 <perror@plt+0x3d9>
+  401524:	48 8d 3d 0b 0b 00 00 	lea    rdi,[rip+0xb0b]        # 402036 <perror@plt+0xeb6>
+  40152b:	e8 c0 fb ff ff       	call   4010f0 <puts@plt>
+  401530:	4c 89 e7             	mov    rdi,r12
+  401533:	e8 c8 fb ff ff       	call   401100 <fclose@plt>
+  401538:	48 8b 84 24 b8 00 00 	mov    rax,QWORD PTR [rsp+0xb8]
+  40153f:	00 
+  401540:	64 48 2b 04 25 28 00 	sub    rax,QWORD PTR fs:0x28
+  401547:	00 00 
+  401549:	75 2f                	jne    40157a <perror@plt+0x3fa>
+  40154b:	48 81 c4 c0 00 00 00 	add    rsp,0xc0
+  401552:	89 d8                	mov    eax,ebx
+  401554:	5b                   	pop    rbx
+  401555:	5d                   	pop    rbp
+  401556:	41 5c                	pop    r12
+  401558:	c3                   	ret
+  401559:	48 8d 3d ce 0a 00 00 	lea    rdi,[rip+0xace]        # 40202e <perror@plt+0xeae>
+  401560:	e8 8b fb ff ff       	call   4010f0 <puts@plt>
+  401565:	eb c9                	jmp    401530 <perror@plt+0x3b0>
+  401567:	48 8d 3d 9f 0a 00 00 	lea    rdi,[rip+0xa9f]        # 40200d <perror@plt+0xe8d>
+  40156e:	e8 7d fb ff ff       	call   4010f0 <puts@plt>
+  401573:	bb 01 00 00 00       	mov    ebx,0x1
+  401578:	eb be                	jmp    401538 <perror@plt+0x3b8>
+  40157a:	e8 a1 fb ff ff       	call   401120 <__stack_chk_fail@plt>
+  40157f:	48 8d 3d a0 0a 00 00 	lea    rdi,[rip+0xaa0]        # 402026 <perror@plt+0xea6>
+  401586:	e8 f5 fb ff ff       	call   401180 <perror@plt>
+  40158b:	eb e6                	jmp    401573 <perror@plt+0x3f3>
+  40158d:	48 8d 3d 8c 0a 00 00 	lea    rdi,[rip+0xa8c]        # 402020 <perror@plt+0xea0>
+  401594:	e8 e7 fb ff ff       	call   401180 <perror@plt>
+  401599:	eb d8                	jmp    401573 <perror@plt+0x3f3>
+
+Disassembly of section .fini:
+
+00000000004015b4 <.fini>:
+  4015b4:	f3 0f 1e fa          	endbr64
+  4015b8:	48 83 ec 08          	sub    rsp,0x8
+  4015bc:	48 83 c4 08          	add    rsp,0x8
+  4015c0:	c3                   	ret

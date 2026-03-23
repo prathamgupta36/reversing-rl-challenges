@@ -1,0 +1,4 @@
+timestamp: 2026-03-07T17:43:22Z
+target: work/interpreter
+outdir: artifacts
+ghidra_status: completed

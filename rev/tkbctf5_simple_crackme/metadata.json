@@ -1,0 +1,35 @@
+{
+  "slug": "simple-crackme",
+  "title": "Simple Crackme",
+  "categories": [
+    "Rev"
+  ],
+  "points": 240,
+  "solves": 14,
+  "authors": [
+    "arata-nvm"
+  ],
+  "attachments": [
+    {
+      "fileName": "simple-crackme.tar.gz",
+      "url": "https://alpacahack-prod.s3.ap-northeast-1.amazonaws.com/87e1a109-0119-41f9-b704-e9eb7df1629e/simple-crackme.tar.gz",
+      "savedAs": "simple-crackme.tar.gz"
+    }
+  ],
+  "flagFormat": "tkbctf{...}",
+  "description": "This is a simple crackme.\n",
+  "descriptionJa": "\u7c21\u5358\u306acrackme\u3067\u3059\u3002\n",
+  "remoteCommands": [],
+  "canonicalUrl": "https://alpacahack.com/ctfs/tkbctf5/challenges/simple-crackme",
+  "spawnForm": null,
+  "submitForm": {
+    "action": "/challenges/simple-crackme/submit-flag",
+    "method": "post",
+    "fields": {
+      "ctfCanonical": "tkbctf5",
+      "flag": null
+    },
+    "buttonText": "\u200b Submit"
+  },
+  "panelText": "Simple Crackme 240 pts (14 solves) Rev Author : arata-nvm This is a simple crackme. simple-crackme.tar.gz \u200b Submit description solves"
+}

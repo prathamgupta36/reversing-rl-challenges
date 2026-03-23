@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+
+TABLE = [
+    0xB6, 0x8C, 0x95, 0x8F, 0x9B, 0x85, 0x4C, 0x5E, 0xEC, 0xB6, 0xB8, 0xC0,
+    0x97, 0x93, 0x0B, 0x58, 0x77, 0x50, 0xB0, 0x2C, 0x7E, 0x28, 0x7A, 0xF1,
+    0xB6, 0x04, 0xEF, 0xBE, 0x5C, 0x44, 0x78, 0xE8, 0x99, 0x81, 0x04, 0x8F,
+    0x03, 0x40, 0xA7, 0x3F, 0xFA, 0xB7, 0x08, 0x01, 0x63, 0x52, 0xE3, 0xAD,
+    0xD1, 0x85, 0x9F, 0x94, 0x21, 0xD5, 0x2A, 0x5C, 0x20, 0xD4, 0x31, 0x12,
+    0xCE, 0xAA, 0x16, 0xC7, 0xAD, 0xDF, 0x29, 0x5D, 0x72, 0xFC, 0x24, 0x90,
+    0x2C,
+]
+
+PREFIX = b"lactf{"
+MASK = (1 << 20) - 1
+
+
+def lfsr_step(state: int) -> int:
+    newbit = (state ^ (state >> 3)) & 1
+    return ((state >> 1) | (newbit << 19)) & MASK
+
+
+def hash20(data: bytes) -> int:
+    state = 0
+    for byte in data:
+        state = (state * 67 + byte) & MASK
+    return state
+
+
+def decode_from_seed(seed: int) -> bytes:
+    state = seed
+    out = bytearray()
+    for value in TABLE:
+        state = lfsr_step(state)
+        out.append(value ^ (state & 0xFF))
+    return bytes(out)
+
+
+def main() -> None:
+    assert len(TABLE) == 73
+    for seed in range(1 << 20):
+        candidate = decode_from_seed(seed)
+        if not candidate.startswith(PREFIX):
+            continue
+        if 0 in candidate:
+            continue
+        if hash20(candidate) != seed:
+            continue
+        print(f"seed=0x{seed:05x}")
+        print(candidate.decode("ascii"))
+        return
+    raise SystemExit("no valid seed found")
+
+
+if __name__ == "__main__":
+    main()

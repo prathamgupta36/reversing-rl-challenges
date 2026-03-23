@@ -1,0 +1,4 @@
+timestamp: 2026-03-21T01:09:20Z
+target: work/challenge7/challenge7
+outdir: artifacts
+ghidra_status: completed

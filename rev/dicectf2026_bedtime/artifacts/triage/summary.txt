@@ -1,0 +1,7 @@
+timestamp: 2026-03-07T17:46:12Z
+binary: /home/al/Downloads/CTF/dicectf2026/rev/bedtime/bedtime
+sha256: c839288fff518078b57b535adaad37df9c406305cb502b22952571016a0bc1ce
+sha1: dca2858140f9c494ce0a5386fad8e61f96356afb
+md5: 4939486bad75e14193384c63b7f0fea6
+---
+/home/al/Downloads/CTF/dicectf2026/rev/bedtime/bedtime: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, stripped

@@ -1,0 +1,61 @@
+arch     x86
+baddr    0x400000
+binsz    708996
+bintype  elf
+bits     64
+canary   false
+class    ELF64
+compiler GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+crypto   false
+endian   little
+havecode true
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      false
+relocs   false
+rpath    NONE
+sanitize false
+static   true
+stripped true
+subsys   linux
+va       true
+[Imports]
+nth vaddr bind type lib name
+――――――――――――――――――――――――――――
+
+[Sections]
+
+nth paddr          size vaddr         vsize perm name
+―――――――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x00000000      0x0 0x00000000      0x0 ---- 
+1   0x00000270     0x30 0x00400270     0x30 -r-- .note.gnu.property
+2   0x000002a0     0x24 0x004002a0     0x24 -r-- .note.gnu.build-id
+3   0x000002c4     0x20 0x004002c4     0x20 -r-- .note.ABI-tag
+4   0x000002e8    0x210 0x004002e8    0x210 -r-- .rela.plt
+5   0x00001000     0x1b 0x00401000     0x1b -r-x .init
+6   0x00001020    0x160 0x00401020    0x160 -r-x .plt
+7   0x00001180  0x7ec80 0x00401180  0x7ec80 -r-x .text
+8   0x0007fe00      0xd 0x0047fe00      0xd -r-x .fini
+9   0x00080000  0x1c284 0x00480000  0x1c284 -r-- .rodata
+10  0x0009c284      0x1 0x0049c284      0x1 -r-- .stapsdt.base
+11  0x0009c2a0     0x60 0x0049c2a0     0x60 -r-- rodata.cst32
+12  0x0009c300   0x99f0 0x0049c300   0x99f0 -r-- .eh_frame
+13  0x000a5cf0    0x138 0x004a5cf0    0x138 -r-- .gcc_except_table
+14  0x000a5f50     0x18 0x004a6f50     0x18 -rw- .tdata
+15  0x000a5f68      0x0 0x004a6f68     0x40 -rw- .tbss
+16  0x000a5f68      0x8 0x004a6f68      0x8 -rw- .init_array
+17  0x000a5f70     0x10 0x004a6f70     0x10 -rw- .fini_array
+18  0x000a5f80   0x3fc8 0x004a6f80   0x3fc8 -rw- .data.rel.ro
+19  0x000a9f48     0x90 0x004aaf48     0x90 -rw- .got
+20  0x000a9fe8     0xc8 0x004aafe8     0xc8 -rw- .got.plt
+21  0x000aa0c0   0x19f8 0x004ab0c0   0x19f8 -rw- .data
+22  0x000abab8      0x0 0x004acac0   0x5868 -rw- .bss
+23  0x000abab8     0x2d 0x00000000     0x2d ---- .comment
+24  0x000abae8   0x15a0 0x00000000   0x15a0 ---- .note.stapsdt
+25  0x000ad088     0xfc 0x00000000     0xfc ---- .shstrtab
+

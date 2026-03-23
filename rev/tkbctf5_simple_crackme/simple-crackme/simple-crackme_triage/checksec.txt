@@ -1,0 +1,8 @@
+[*] '/home/al/Downloads/CTF/tkbctf5_2026/rev/simple-crackme/simple-crackme/simple-crackme'
+    Arch:       amd64-64-little
+    RELRO:      No RELRO
+    Stack:      Canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x400000)
+    SHSTK:      Enabled
+    IBT:        Enabled

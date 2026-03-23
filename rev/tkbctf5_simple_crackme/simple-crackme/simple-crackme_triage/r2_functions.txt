@@ -1,0 +1,16 @@
+[2K0x00401190    1 38           entry0
+0x00401170    1 10           sym.imp.fopencookie
+0x004010f0    1 10           sym.imp.puts
+0x00401100    1 10           sym.imp.fclose
+0x00401110    1 10           sym.imp.strlen
+0x00401120    1 10           sym.imp.__stack_chk_fail
+0x00401130    1 10           sym.imp.strcspn
+0x00401140    1 10           sym.imp.fgets
+0x00401150    1 10           sym.imp.syscall
+0x00401160    1 10           sym.imp.access
+0x004010e0    1 10           sym.imp.fopen
+0x00401180    1 10           sym.imp.perror
+0x00401270    5 118  -> 55   entry.init0
+0x00401240    3 33   -> 32   entry.fini0
+0x004011d0    4 33   -> 31   fcn.004011d0
+0x004012d0   30 715  -> 712  fcn.004012d0

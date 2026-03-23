@@ -1,0 +1,1200 @@
+
+/home/al/Downloads/CTF/tamuctf2026_bot/rev/challenge7/work/challenge7/challenge7:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000002000 <.init>:
+    2000:	48 83 ec 08          	sub    rsp,0x8
+    2004:	48 8b 05 b5 ff 00 00 	mov    rax,QWORD PTR [rip+0xffb5]        # 11fc0 <__cxa_finalize@plt+0xfe50>
+    200b:	48 85 c0             	test   rax,rax
+    200e:	74 02                	je     2012 <getenv@plt-0x1e>
+    2010:	ff d0                	call   rax
+    2012:	48 83 c4 08          	add    rsp,0x8
+    2016:	c3                   	ret
+
+Disassembly of section .plt:
+
+0000000000002020 <getenv@plt-0x10>:
+    2020:	ff 35 ca ff 00 00    	push   QWORD PTR [rip+0xffca]        # 11ff0 <__cxa_finalize@plt+0xfe80>
+    2026:	ff 25 cc ff 00 00    	jmp    QWORD PTR [rip+0xffcc]        # 11ff8 <__cxa_finalize@plt+0xfe88>
+    202c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+
+0000000000002030 <getenv@plt>:
+    2030:	ff 25 ca ff 00 00    	jmp    QWORD PTR [rip+0xffca]        # 12000 <__cxa_finalize@plt+0xfe90>
+    2036:	68 00 00 00 00       	push   0x0
+    203b:	e9 e0 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002040 <dl_iterate_phdr@plt>:
+    2040:	ff 25 c2 ff 00 00    	jmp    QWORD PTR [rip+0xffc2]        # 12008 <__cxa_finalize@plt+0xfe98>
+    2046:	68 01 00 00 00       	push   0x1
+    204b:	e9 d0 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002050 <free@plt>:
+    2050:	ff 25 ba ff 00 00    	jmp    QWORD PTR [rip+0xffba]        # 12010 <__cxa_finalize@plt+0xfea0>
+    2056:	68 02 00 00 00       	push   0x2
+    205b:	e9 c0 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002060 <puts@plt>:
+    2060:	ff 25 b2 ff 00 00    	jmp    QWORD PTR [rip+0xffb2]        # 12018 <__cxa_finalize@plt+0xfea8>
+    2066:	68 03 00 00 00       	push   0x3
+    206b:	e9 b0 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002070 <fread@plt>:
+    2070:	ff 25 aa ff 00 00    	jmp    QWORD PTR [rip+0xffaa]        # 12020 <__cxa_finalize@plt+0xfeb0>
+    2076:	68 04 00 00 00       	push   0x4
+    207b:	e9 a0 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002080 <fclose@plt>:
+    2080:	ff 25 a2 ff 00 00    	jmp    QWORD PTR [rip+0xffa2]        # 12028 <__cxa_finalize@plt+0xfeb8>
+    2086:	68 05 00 00 00       	push   0x5
+    208b:	e9 90 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002090 <mmap@plt>:
+    2090:	ff 25 9a ff 00 00    	jmp    QWORD PTR [rip+0xff9a]        # 12030 <__cxa_finalize@plt+0xfec0>
+    2096:	68 06 00 00 00       	push   0x6
+    209b:	e9 80 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020a0 <printf@plt>:
+    20a0:	ff 25 92 ff 00 00    	jmp    QWORD PTR [rip+0xff92]        # 12038 <__cxa_finalize@plt+0xfec8>
+    20a6:	68 07 00 00 00       	push   0x7
+    20ab:	e9 70 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020b0 <strcspn@plt>:
+    20b0:	ff 25 8a ff 00 00    	jmp    QWORD PTR [rip+0xff8a]        # 12040 <__cxa_finalize@plt+0xfed0>
+    20b6:	68 08 00 00 00       	push   0x8
+    20bb:	e9 60 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020c0 <memcmp@plt>:
+    20c0:	ff 25 82 ff 00 00    	jmp    QWORD PTR [rip+0xff82]        # 12048 <__cxa_finalize@plt+0xfed8>
+    20c6:	68 09 00 00 00       	push   0x9
+    20cb:	e9 50 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020d0 <fgets@plt>:
+    20d0:	ff 25 7a ff 00 00    	jmp    QWORD PTR [rip+0xff7a]        # 12050 <__cxa_finalize@plt+0xfee0>
+    20d6:	68 0a 00 00 00       	push   0xa
+    20db:	e9 40 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020e0 <calloc@plt>:
+    20e0:	ff 25 72 ff 00 00    	jmp    QWORD PTR [rip+0xff72]        # 12058 <__cxa_finalize@plt+0xfee8>
+    20e6:	68 0b 00 00 00       	push   0xb
+    20eb:	e9 30 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+00000000000020f0 <strcmp@plt>:
+    20f0:	ff 25 6a ff 00 00    	jmp    QWORD PTR [rip+0xff6a]        # 12060 <__cxa_finalize@plt+0xfef0>
+    20f6:	68 0c 00 00 00       	push   0xc
+    20fb:	e9 20 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002100 <malloc@plt>:
+    2100:	ff 25 62 ff 00 00    	jmp    QWORD PTR [rip+0xff62]        # 12068 <__cxa_finalize@plt+0xfef8>
+    2106:	68 0d 00 00 00       	push   0xd
+    210b:	e9 10 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002110 <fflush@plt>:
+    2110:	ff 25 5a ff 00 00    	jmp    QWORD PTR [rip+0xff5a]        # 12070 <__cxa_finalize@plt+0xff00>
+    2116:	68 0e 00 00 00       	push   0xe
+    211b:	e9 00 ff ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002120 <fseek@plt>:
+    2120:	ff 25 52 ff 00 00    	jmp    QWORD PTR [rip+0xff52]        # 12078 <__cxa_finalize@plt+0xff08>
+    2126:	68 0f 00 00 00       	push   0xf
+    212b:	e9 f0 fe ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002130 <munmap@plt>:
+    2130:	ff 25 4a ff 00 00    	jmp    QWORD PTR [rip+0xff4a]        # 12080 <__cxa_finalize@plt+0xff10>
+    2136:	68 10 00 00 00       	push   0x10
+    213b:	e9 e0 fe ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002140 <memmove@plt>:
+    2140:	ff 25 42 ff 00 00    	jmp    QWORD PTR [rip+0xff42]        # 12088 <__cxa_finalize@plt+0xff18>
+    2146:	68 11 00 00 00       	push   0x11
+    214b:	e9 d0 fe ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002150 <fopen@plt>:
+    2150:	ff 25 3a ff 00 00    	jmp    QWORD PTR [rip+0xff3a]        # 12090 <__cxa_finalize@plt+0xff20>
+    2156:	68 12 00 00 00       	push   0x12
+    215b:	e9 c0 fe ff ff       	jmp    2020 <getenv@plt-0x10>
+
+0000000000002160 <strtoul@plt>:
+    2160:	ff 25 32 ff 00 00    	jmp    QWORD PTR [rip+0xff32]        # 12098 <__cxa_finalize@plt+0xff28>
+    2166:	68 13 00 00 00       	push   0x13
+    216b:	e9 b0 fe ff ff       	jmp    2020 <getenv@plt-0x10>
+
+Disassembly of section .plt.got:
+
+0000000000002170 <__cxa_finalize@plt>:
+    2170:	ff 25 5a fe 00 00    	jmp    QWORD PTR [rip+0xfe5a]        # 11fd0 <__cxa_finalize@plt+0xfe60>
+    2176:	66 90                	xchg   ax,ax
+
+Disassembly of section .text:
+
+0000000000002180 <.text>:
+    2180:	41 57                	push   r15
+    2182:	31 c0                	xor    eax,eax
+    2184:	b9 0c 00 00 00       	mov    ecx,0xc
+    2189:	48 8d 35 9e 1e 00 00 	lea    rsi,[rip+0x1e9e]        # 402e <__cxa_finalize@plt+0x1ebe>
+    2190:	41 56                	push   r14
+    2192:	41 55                	push   r13
+    2194:	41 54                	push   r12
+    2196:	55                   	push   rbp
+    2197:	53                   	push   rbx
+    2198:	48 81 ec 28 02 00 00 	sub    rsp,0x228
+    219f:	48 8d 6c 24 50       	lea    rbp,[rsp+0x50]
+    21a4:	48 89 ef             	mov    rdi,rbp
+    21a7:	f3 48 ab             	rep stos QWORD PTR es:[rdi],rax
+    21aa:	48 8d 3d 80 1e 00 00 	lea    rdi,[rip+0x1e80]        # 4031 <__cxa_finalize@plt+0x1ec1>
+    21b1:	e8 9a ff ff ff       	call   2150 <fopen@plt>
+    21b6:	48 85 c0             	test   rax,rax
+    21b9:	74 4a                	je     2205 <__cxa_finalize@plt+0x95>
+    21bb:	49 89 c4             	mov    r12,rax
+    21be:	48 8d 84 24 20 01 00 	lea    rax,[rsp+0x120]
+    21c5:	00 
+    21c6:	ba 40 00 00 00       	mov    edx,0x40
+    21cb:	be 01 00 00 00       	mov    esi,0x1
+    21d0:	4c 89 e1             	mov    rcx,r12
+    21d3:	48 89 c7             	mov    rdi,rax
+    21d6:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+    21db:	e8 90 fe ff ff       	call   2070 <fread@plt>
+    21e0:	48 83 f8 40          	cmp    rax,0x40
+    21e4:	75 17                	jne    21fd <__cxa_finalize@plt+0x8d>
+    21e6:	81 bc 24 20 01 00 00 	cmp    DWORD PTR [rsp+0x120],0x464c457f
+    21ed:	7f 45 4c 46 
+    21f1:	75 0a                	jne    21fd <__cxa_finalize@plt+0x8d>
+    21f3:	80 bc 24 24 01 00 00 	cmp    BYTE PTR [rsp+0x124],0x2
+    21fa:	02 
+    21fb:	74 2d                	je     222a <__cxa_finalize@plt+0xba>
+    21fd:	4c 89 e7             	mov    rdi,r12
+    2200:	e8 7b fe ff ff       	call   2080 <fclose@plt>
+    2205:	48 8d 3d 3a 1e 00 00 	lea    rdi,[rip+0x1e3a]        # 4046 <__cxa_finalize@plt+0x1ed6>
+    220c:	e8 4f fe ff ff       	call   2060 <puts@plt>
+    2211:	bb 01 00 00 00       	mov    ebx,0x1
+    2216:	48 81 c4 28 02 00 00 	add    rsp,0x228
+    221d:	89 d8                	mov    eax,ebx
+    221f:	5b                   	pop    rbx
+    2220:	5d                   	pop    rbp
+    2221:	41 5c                	pop    r12
+    2223:	41 5d                	pop    r13
+    2225:	41 5e                	pop    r14
+    2227:	41 5f                	pop    r15
+    2229:	c3                   	ret
+    222a:	48 8b 9c 24 48 01 00 	mov    rbx,QWORD PTR [rsp+0x148]
+    2231:	00 
+    2232:	48 85 db             	test   rbx,rbx
+    2235:	74 c6                	je     21fd <__cxa_finalize@plt+0x8d>
+    2237:	66 83 bc 24 5a 01 00 	cmp    WORD PTR [rsp+0x15a],0x40
+    223e:	00 40 
+    2240:	75 bb                	jne    21fd <__cxa_finalize@plt+0x8d>
+    2242:	0f b7 84 24 5c 01 00 	movzx  eax,WORD PTR [rsp+0x15c]
+    2249:	00 
+    224a:	66 85 c0             	test   ax,ax
+    224d:	74 ae                	je     21fd <__cxa_finalize@plt+0x8d>
+    224f:	0f b7 f8             	movzx  edi,ax
+    2252:	be 40 00 00 00       	mov    esi,0x40
+    2257:	e8 84 fe ff ff       	call   20e0 <calloc@plt>
+    225c:	49 89 c5             	mov    r13,rax
+    225f:	48 85 c0             	test   rax,rax
+    2262:	74 99                	je     21fd <__cxa_finalize@plt+0x8d>
+    2264:	31 d2                	xor    edx,edx
+    2266:	48 89 de             	mov    rsi,rbx
+    2269:	4c 89 e7             	mov    rdi,r12
+    226c:	e8 af fe ff ff       	call   2120 <fseek@plt>
+    2271:	85 c0                	test   eax,eax
+    2273:	0f 85 04 01 00 00    	jne    237d <__cxa_finalize@plt+0x20d>
+    2279:	0f b7 94 24 5c 01 00 	movzx  edx,WORD PTR [rsp+0x15c]
+    2280:	00 
+    2281:	4c 89 e1             	mov    rcx,r12
+    2284:	be 40 00 00 00       	mov    esi,0x40
+    2289:	4c 89 ef             	mov    rdi,r13
+    228c:	e8 df fd ff ff       	call   2070 <fread@plt>
+    2291:	48 89 c1             	mov    rcx,rax
+    2294:	0f b7 84 24 5c 01 00 	movzx  eax,WORD PTR [rsp+0x15c]
+    229b:	00 
+    229c:	48 89 c2             	mov    rdx,rax
+    229f:	48 39 c1             	cmp    rcx,rax
+    22a2:	0f 85 d5 00 00 00    	jne    237d <__cxa_finalize@plt+0x20d>
+    22a8:	0f b7 84 24 5e 01 00 	movzx  eax,WORD PTR [rsp+0x15e]
+    22af:	00 
+    22b0:	66 39 d0             	cmp    ax,dx
+    22b3:	0f 83 c4 00 00 00    	jae    237d <__cxa_finalize@plt+0x20d>
+    22b9:	0f b7 d8             	movzx  ebx,ax
+    22bc:	48 c1 e3 06          	shl    rbx,0x6
+    22c0:	4c 01 eb             	add    rbx,r13
+    22c3:	48 8b 7b 20          	mov    rdi,QWORD PTR [rbx+0x20]
+    22c7:	e8 34 fe ff ff       	call   2100 <malloc@plt>
+    22cc:	49 89 c6             	mov    r14,rax
+    22cf:	48 85 c0             	test   rax,rax
+    22d2:	0f 84 a5 00 00 00    	je     237d <__cxa_finalize@plt+0x20d>
+    22d8:	48 8b 73 18          	mov    rsi,QWORD PTR [rbx+0x18]
+    22dc:	31 d2                	xor    edx,edx
+    22de:	4c 89 e7             	mov    rdi,r12
+    22e1:	e8 3a fe ff ff       	call   2120 <fseek@plt>
+    22e6:	85 c0                	test   eax,eax
+    22e8:	0f 85 87 00 00 00    	jne    2375 <__cxa_finalize@plt+0x205>
+    22ee:	0f b7 84 24 5e 01 00 	movzx  eax,WORD PTR [rsp+0x15e]
+    22f5:	00 
+    22f6:	4c 89 e1             	mov    rcx,r12
+    22f9:	be 01 00 00 00       	mov    esi,0x1
+    22fe:	4c 89 f7             	mov    rdi,r14
+    2301:	48 c1 e0 06          	shl    rax,0x6
+    2305:	49 8b 54 05 20       	mov    rdx,QWORD PTR [r13+rax*1+0x20]
+    230a:	e8 61 fd ff ff       	call   2070 <fread@plt>
+    230f:	48 89 c2             	mov    rdx,rax
+    2312:	0f b7 84 24 5e 01 00 	movzx  eax,WORD PTR [rsp+0x15e]
+    2319:	00 
+    231a:	48 c1 e0 06          	shl    rax,0x6
+    231e:	49 3b 54 05 20       	cmp    rdx,QWORD PTR [r13+rax*1+0x20]
+    2323:	75 50                	jne    2375 <__cxa_finalize@plt+0x205>
+    2325:	0f b7 84 24 5c 01 00 	movzx  eax,WORD PTR [rsp+0x15c]
+    232c:	00 
+    232d:	4c 89 e9             	mov    rcx,r13
+    2330:	31 db                	xor    ebx,ebx
+    2332:	4c 8d 3d 07 1d 00 00 	lea    r15,[rip+0x1d07]        # 4040 <__cxa_finalize@plt+0x1ed0>
+    2339:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+    233e:	eb 2b                	jmp    236b <__cxa_finalize@plt+0x1fb>
+    2340:	8b 39                	mov    edi,DWORD PTR [rcx]
+    2342:	4c 89 fe             	mov    rsi,r15
+    2345:	48 89 4c 24 10       	mov    QWORD PTR [rsp+0x10],rcx
+    234a:	48 89 0c 24          	mov    QWORD PTR [rsp],rcx
+    234e:	4c 01 f7             	add    rdi,r14
+    2351:	e8 9a fd ff ff       	call   20f0 <strcmp@plt>
+    2356:	48 8b 0c 24          	mov    rcx,QWORD PTR [rsp]
+    235a:	48 8b 54 24 10       	mov    rdx,QWORD PTR [rsp+0x10]
+    235f:	48 83 c1 40          	add    rcx,0x40
+    2363:	85 c0                	test   eax,eax
+    2365:	74 23                	je     238a <__cxa_finalize@plt+0x21a>
+    2367:	48 83 c3 01          	add    rbx,0x1
+    236b:	48 8b 44 24 18       	mov    rax,QWORD PTR [rsp+0x18]
+    2370:	48 39 c3             	cmp    rbx,rax
+    2373:	72 cb                	jb     2340 <__cxa_finalize@plt+0x1d0>
+    2375:	4c 89 f7             	mov    rdi,r14
+    2378:	e8 d3 fc ff ff       	call   2050 <free@plt>
+    237d:	4c 89 ef             	mov    rdi,r13
+    2380:	e8 cb fc ff ff       	call   2050 <free@plt>
+    2385:	e9 73 fe ff ff       	jmp    21fd <__cxa_finalize@plt+0x8d>
+    238a:	48 8b 42 10          	mov    rax,QWORD PTR [rdx+0x10]
+    238e:	48 85 c0             	test   rax,rax
+    2391:	74 e2                	je     2375 <__cxa_finalize@plt+0x205>
+    2393:	48 83 7a 20 00       	cmp    QWORD PTR [rdx+0x20],0x0
+    2398:	74 db                	je     2375 <__cxa_finalize@plt+0x205>
+    239a:	66 83 bc 24 30 01 00 	cmp    WORD PTR [rsp+0x130],0x3
+    23a1:	00 03 
+    23a3:	0f 84 5d 06 00 00    	je     2a06 <__cxa_finalize@plt+0x896>
+    23a9:	48 89 84 24 a0 00 00 	mov    QWORD PTR [rsp+0xa0],rax
+    23b0:	00 
+    23b1:	48 8b 42 20          	mov    rax,QWORD PTR [rdx+0x20]
+    23b5:	4c 89 f7             	mov    rdi,r14
+    23b8:	48 89 84 24 a8 00 00 	mov    QWORD PTR [rsp+0xa8],rax
+    23bf:	00 
+    23c0:	e8 8b fc ff ff       	call   2050 <free@plt>
+    23c5:	4c 89 ef             	mov    rdi,r13
+    23c8:	e8 83 fc ff ff       	call   2050 <free@plt>
+    23cd:	4c 89 e7             	mov    rdi,r12
+    23d0:	e8 ab fc ff ff       	call   2080 <fclose@plt>
+    23d5:	48 89 ef             	mov    rdi,rbp
+    23d8:	e8 f3 0e 00 00       	call   32d0 <__cxa_finalize@plt+0x1160>
+    23dd:	85 c0                	test   eax,eax
+    23df:	0f 84 20 fe ff ff    	je     2205 <__cxa_finalize@plt+0x95>
+    23e5:	45 31 c9             	xor    r9d,r9d
+    23e8:	41 83 c8 ff          	or     r8d,0xffffffff
+    23ec:	b9 22 00 00 00       	mov    ecx,0x22
+    23f1:	31 ff                	xor    edi,edi
+    23f3:	ba 07 00 00 00       	mov    edx,0x7
+    23f8:	be 60 1f 00 00       	mov    esi,0x1f60
+    23fd:	48 c7 44 24 58 60 1f 	mov    QWORD PTR [rsp+0x58],0x1f60
+    2404:	00 00 
+    2406:	e8 85 fc ff ff       	call   2090 <mmap@plt>
+    240b:	48 89 44 24 50       	mov    QWORD PTR [rsp+0x50],rax
+    2410:	48 89 c3             	mov    rbx,rax
+    2413:	48 83 f8 ff          	cmp    rax,0xffffffffffffffff
+    2417:	0f 84 e8 fd ff ff    	je     2205 <__cxa_finalize@plt+0x95>
+    241d:	48 8b 05 ec e2 00 00 	mov    rax,QWORD PTR [rip+0xe2ec]        # 10710 <__cxa_finalize@plt+0xe5a0>
+    2424:	66 0f 6f 05 d4 e2 00 	movdqa xmm0,XMMWORD PTR [rip+0xe2d4]        # 10700 <__cxa_finalize@plt+0xe590>
+    242b:	00 
+    242c:	48 8d 3d cd f1 00 00 	lea    rdi,[rip+0xf1cd]        # 11600 <__cxa_finalize@plt+0xf490>
+    2433:	31 c9                	xor    ecx,ecx
+    2435:	48 89 fa             	mov    rdx,rdi
+    2438:	48 89 44 24 70       	mov    QWORD PTR [rsp+0x70],rax
+    243d:	0f 29 44 24 60       	movaps XMMWORD PTR [rsp+0x60],xmm0
+    2442:	eb 16                	jmp    245a <__cxa_finalize@plt+0x2ea>
+    2444:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2448:	48 83 c1 01          	add    rcx,0x1
+    244c:	48 83 c2 10          	add    rdx,0x10
+    2450:	48 83 f9 7d          	cmp    rcx,0x7d
+    2454:	0f 84 20 05 00 00    	je     297a <__cxa_finalize@plt+0x80a>
+    245a:	8b 32                	mov    esi,DWORD PTR [rdx]
+    245c:	8b 42 04             	mov    eax,DWORD PTR [rdx+0x4]
+    245f:	48 01 f0             	add    rax,rsi
+    2462:	48 3d c5 00 00 00    	cmp    rax,0xc5
+    2468:	76 de                	jbe    2448 <__cxa_finalize@plt+0x2d8>
+    246a:	48 81 fe c5 00 00 00 	cmp    rsi,0xc5
+    2471:	77 d5                	ja     2448 <__cxa_finalize@plt+0x2d8>
+    2473:	b8 c5 00 00 00       	mov    eax,0xc5
+    2478:	48 c1 e1 04          	shl    rcx,0x4
+    247c:	48 29 f0             	sub    rax,rsi
+    247f:	48 8b 4c 0f 08       	mov    rcx,QWORD PTR [rdi+rcx*1+0x8]
+    2484:	48 89 c2             	mov    rdx,rax
+    2487:	83 e2 1f             	and    edx,0x1f
+    248a:	0f b6 04 01          	movzx  eax,BYTE PTR [rcx+rax*1]
+    248e:	32 84 14 80 00 00 00 	xor    al,BYTE PTR [rsp+rdx*1+0x80]
+    2495:	88 83 b0 0f 00 00    	mov    BYTE PTR [rbx+0xfb0],al
+    249b:	48 8d 3d a8 1b 00 00 	lea    rdi,[rip+0x1ba8]        # 404a <__cxa_finalize@plt+0x1eda>
+    24a2:	31 c0                	xor    eax,eax
+    24a4:	e8 f7 fb ff ff       	call   20a0 <printf@plt>
+    24a9:	48 8b 3d 10 fc 00 00 	mov    rdi,QWORD PTR [rip+0xfc10]        # 120c0 <stdout@GLIBC_2.2.5>
+    24b0:	e8 5b fc ff ff       	call   2110 <fflush@plt>
+    24b5:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+    24ba:	be 00 01 00 00       	mov    esi,0x100
+    24bf:	48 8b 15 0a fc 00 00 	mov    rdx,QWORD PTR [rip+0xfc0a]        # 120d0 <stdin@GLIBC_2.2.5>
+    24c6:	e8 05 fc ff ff       	call   20d0 <fgets@plt>
+    24cb:	48 85 c0             	test   rax,rax
+    24ce:	0f 84 cd 04 00 00    	je     29a1 <__cxa_finalize@plt+0x831>
+    24d4:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+    24d9:	48 8d 35 71 1b 00 00 	lea    rsi,[rip+0x1b71]        # 4051 <__cxa_finalize@plt+0x1ee1>
+    24e0:	4c 8d 2d 59 1d 00 00 	lea    r13,[rip+0x1d59]        # 4240 <__cxa_finalize@plt+0x20d0>
+    24e7:	e8 c4 fb ff ff       	call   20b0 <strcspn@plt>
+    24ec:	48 c7 44 24 10 0e 01 	mov    QWORD PTR [rsp+0x10],0x10e
+    24f3:	00 00 
+    24f5:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+    24fa:	c6 84 04 20 01 00 00 	mov    BYTE PTR [rsp+rax*1+0x120],0x0
+    2501:	00 
+    2502:	48 89 ef             	mov    rdi,rbp
+    2505:	e8 c6 0d 00 00       	call   32d0 <__cxa_finalize@plt+0x1160>
+    250a:	85 c0                	test   eax,eax
+    250c:	0f 84 6f 04 00 00    	je     2981 <__cxa_finalize@plt+0x811>
+    2512:	48 8b 5c 24 50       	mov    rbx,QWORD PTR [rsp+0x50]
+    2517:	48 8b 44 24 68       	mov    rax,QWORD PTR [rsp+0x68]
+    251c:	66 0f ef c0          	pxor   xmm0,xmm0
+    2520:	66 0f 6f 0d 98 e1 00 	movdqa xmm1,XMMWORD PTR [rip+0xe198]        # 106c0 <__cxa_finalize@plt+0xe550>
+    2527:	00 
+    2528:	66 0f 6f 15 a0 e1 00 	movdqa xmm2,XMMWORD PTR [rip+0xe1a0]        # 106d0 <__cxa_finalize@plt+0xe560>
+    252f:	00 
+    2530:	0f 29 84 24 10 01 00 	movaps XMMWORD PTR [rsp+0x110],xmm0
+    2537:	00 
+    2538:	48 89 1c 24          	mov    QWORD PTR [rsp],rbx
+    253c:	4c 8b 44 24 60       	mov    r8,QWORD PTR [rsp+0x60]
+    2541:	48 8d 9c 24 b0 00 00 	lea    rbx,[rsp+0xb0]
+    2548:	00 
+    2549:	0f 29 8c 24 f0 00 00 	movaps XMMWORD PTR [rsp+0xf0],xmm1
+    2550:	00 
+    2551:	0f 29 94 24 00 01 00 	movaps XMMWORD PTR [rsp+0x100],xmm2
+    2558:	00 
+    2559:	48 85 c0             	test   rax,rax
+    255c:	74 72                	je     25d0 <__cxa_finalize@plt+0x460>
+    255e:	48 8b 1c 24          	mov    rbx,QWORD PTR [rsp]
+    2562:	4e 8d 34 03          	lea    r14,[rbx+r8*1]
+    2566:	49 01 c0             	add    r8,rax
+    2569:	31 c0                	xor    eax,eax
+    256b:	4e 8d 24 03          	lea    r12,[rbx+r8*1]
+    256f:	48 8d 9c 24 b0 00 00 	lea    rbx,[rsp+0xb0]
+    2576:	00 
+    2577:	eb 10                	jmp    2589 <__cxa_finalize@plt+0x419>
+    2579:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2580:	49 83 c6 01          	add    r14,0x1
+    2584:	4d 39 e6             	cmp    r14,r12
+    2587:	74 47                	je     25d0 <__cxa_finalize@plt+0x460>
+    2589:	48 8d 50 01          	lea    rdx,[rax+0x1]
+    258d:	48 89 94 24 18 01 00 	mov    QWORD PTR [rsp+0x118],rdx
+    2594:	00 
+    2595:	41 0f b6 0e          	movzx  ecx,BYTE PTR [r14]
+    2599:	88 8c 04 b0 00 00 00 	mov    BYTE PTR [rsp+rax*1+0xb0],cl
+    25a0:	48 89 d0             	mov    rax,rdx
+    25a3:	48 83 fa 40          	cmp    rdx,0x40
+    25a7:	75 d7                	jne    2580 <__cxa_finalize@plt+0x410>
+    25a9:	48 89 de             	mov    rsi,rbx
+    25ac:	48 89 df             	mov    rdi,rbx
+    25af:	49 83 c6 01          	add    r14,0x1
+    25b3:	e8 98 05 00 00       	call   2b50 <__cxa_finalize@plt+0x9e0>
+    25b8:	31 c0                	xor    eax,eax
+    25ba:	48 81 84 24 10 01 00 	add    QWORD PTR [rsp+0x110],0x200
+    25c1:	00 00 02 00 00 
+    25c6:	4d 39 e6             	cmp    r14,r12
+    25c9:	75 be                	jne    2589 <__cxa_finalize@plt+0x419>
+    25cb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    25d0:	8b 54 24 70          	mov    edx,DWORD PTR [rsp+0x70]
+    25d4:	4c 8d 64 24 2c       	lea    r12,[rsp+0x2c]
+    25d9:	4c 8d 74 24 30       	lea    r14,[rsp+0x30]
+    25de:	89 54 24 2c          	mov    DWORD PTR [rsp+0x2c],edx
+    25e2:	eb 0d                	jmp    25f1 <__cxa_finalize@plt+0x481>
+    25e4:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    25e8:	49 83 c4 01          	add    r12,0x1
+    25ec:	4d 39 f4             	cmp    r12,r14
+    25ef:	74 44                	je     2635 <__cxa_finalize@plt+0x4c5>
+    25f1:	41 0f b6 34 24       	movzx  esi,BYTE PTR [r12]
+    25f6:	48 8d 48 01          	lea    rcx,[rax+0x1]
+    25fa:	48 89 8c 24 18 01 00 	mov    QWORD PTR [rsp+0x118],rcx
+    2601:	00 
+    2602:	40 88 b4 04 b0 00 00 	mov    BYTE PTR [rsp+rax*1+0xb0],sil
+    2609:	00 
+    260a:	48 89 c8             	mov    rax,rcx
+    260d:	48 83 f9 40          	cmp    rcx,0x40
+    2611:	75 d5                	jne    25e8 <__cxa_finalize@plt+0x478>
+    2613:	48 89 de             	mov    rsi,rbx
+    2616:	48 89 df             	mov    rdi,rbx
+    2619:	49 83 c4 01          	add    r12,0x1
+    261d:	e8 2e 05 00 00       	call   2b50 <__cxa_finalize@plt+0x9e0>
+    2622:	31 c0                	xor    eax,eax
+    2624:	48 81 84 24 10 01 00 	add    QWORD PTR [rsp+0x110],0x200
+    262b:	00 00 02 00 00 
+    2630:	4d 39 f4             	cmp    r12,r14
+    2633:	75 bc                	jne    25f1 <__cxa_finalize@plt+0x481>
+    2635:	4c 8d a4 24 80 00 00 	lea    r12,[rsp+0x80]
+    263c:	00 
+    263d:	4c 8d bc 24 a0 00 00 	lea    r15,[rsp+0xa0]
+    2644:	00 
+    2645:	eb 1a                	jmp    2661 <__cxa_finalize@plt+0x4f1>
+    2647:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    264e:	00 00 
+    2650:	49 83 c4 01          	add    r12,0x1
+    2654:	4d 39 fc             	cmp    r12,r15
+    2657:	74 53                	je     26ac <__cxa_finalize@plt+0x53c>
+    2659:	48 8b 84 24 18 01 00 	mov    rax,QWORD PTR [rsp+0x118]
+    2660:	00 
+    2661:	41 0f b6 34 24       	movzx  esi,BYTE PTR [r12]
+    2666:	48 8d 48 01          	lea    rcx,[rax+0x1]
+    266a:	48 89 8c 24 18 01 00 	mov    QWORD PTR [rsp+0x118],rcx
+    2671:	00 
+    2672:	40 88 b4 04 b0 00 00 	mov    BYTE PTR [rsp+rax*1+0xb0],sil
+    2679:	00 
+    267a:	48 83 f9 40          	cmp    rcx,0x40
+    267e:	75 d0                	jne    2650 <__cxa_finalize@plt+0x4e0>
+    2680:	48 89 de             	mov    rsi,rbx
+    2683:	48 89 df             	mov    rdi,rbx
+    2686:	49 83 c4 01          	add    r12,0x1
+    268a:	e8 c1 04 00 00       	call   2b50 <__cxa_finalize@plt+0x9e0>
+    268f:	48 81 84 24 10 01 00 	add    QWORD PTR [rsp+0x110],0x200
+    2696:	00 00 02 00 00 
+    269b:	48 c7 84 24 18 01 00 	mov    QWORD PTR [rsp+0x118],0x0
+    26a2:	00 00 00 00 00 
+    26a7:	4d 39 fc             	cmp    r12,r15
+    26aa:	75 ad                	jne    2659 <__cxa_finalize@plt+0x4e9>
+    26ac:	4c 89 f6             	mov    rsi,r14
+    26af:	48 89 df             	mov    rdi,rbx
+    26b2:	45 31 ff             	xor    r15d,r15d
+    26b5:	e8 56 09 00 00       	call   3010 <__cxa_finalize@plt+0xea0>
+    26ba:	48 8d 15 7f 1b 00 00 	lea    rdx,[rip+0x1b7f]        # 4240 <__cxa_finalize@plt+0x20d0>
+    26c1:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    26c8:	49 8b 36             	mov    rsi,QWORD PTR [r14]
+    26cb:	49 8b 46 08          	mov    rax,QWORD PTR [r14+0x8]
+    26cf:	48 33 32             	xor    rsi,QWORD PTR [rdx]
+    26d2:	48 33 42 08          	xor    rax,QWORD PTR [rdx+0x8]
+    26d6:	48 09 f0             	or     rax,rsi
+    26d9:	0f 85 81 02 00 00    	jne    2960 <__cxa_finalize@plt+0x7f0>
+    26df:	49 8b 76 10          	mov    rsi,QWORD PTR [r14+0x10]
+    26e3:	49 8b 46 18          	mov    rax,QWORD PTR [r14+0x18]
+    26e7:	48 33 72 10          	xor    rsi,QWORD PTR [rdx+0x10]
+    26eb:	48 33 42 18          	xor    rax,QWORD PTR [rdx+0x18]
+    26ef:	48 09 f0             	or     rax,rsi
+    26f2:	0f 85 68 02 00 00    	jne    2960 <__cxa_finalize@plt+0x7f0>
+    26f8:	4b 8d 04 7f          	lea    rax,[r15+r15*2]
+    26fc:	48 89 ef             	mov    rdi,rbp
+    26ff:	4d 63 e7             	movsxd r12,r15d
+    2702:	49 8d 04 87          	lea    rax,[r15+rax*4]
+    2706:	4d 8d 74 85 00       	lea    r14,[r13+rax*4+0x0]
+    270b:	e8 c0 0b 00 00       	call   32d0 <__cxa_finalize@plt+0x1160>
+    2710:	85 c0                	test   eax,eax
+    2712:	0f 84 69 02 00 00    	je     2981 <__cxa_finalize@plt+0x811>
+    2718:	48 8b 44 24 50       	mov    rax,QWORD PTR [rsp+0x50]
+    271d:	49 63 cf             	movsxd rcx,r15d
+    2720:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+    2724:	48 8d 04 49          	lea    rax,[rcx+rcx*2]
+    2728:	48 8d 04 81          	lea    rax,[rcx+rax*4]
+    272c:	49 8d 44 85 00       	lea    rax,[r13+rax*4+0x0]
+    2731:	80 78 20 05          	cmp    BYTE PTR [rax+0x20],0x5
+    2735:	77 67                	ja     279e <__cxa_finalize@plt+0x62e>
+    2737:	0f b6 40 20          	movzx  eax,BYTE PTR [rax+0x20]
+    273b:	48 8d 3d 1e 19 00 00 	lea    rdi,[rip+0x191e]        # 4060 <__cxa_finalize@plt+0x1ef0>
+    2742:	48 63 04 87          	movsxd rax,DWORD PTR [rdi+rax*4]
+    2746:	48 01 f8             	add    rax,rdi
+    2749:	ff e0                	jmp    rax
+    274b:	4d 6b e4 34          	imul   r12,r12,0x34
+    274f:	4d 01 ec             	add    r12,r13
+    2752:	41 83 7c 24 28 01    	cmp    DWORD PTR [r12+0x28],0x1
+    2758:	41 8b 44 24 24       	mov    eax,DWORD PTR [r12+0x24]
+    275d:	75 3f                	jne    279e <__cxa_finalize@plt+0x62e>
+    275f:	48 3b 44 24 68       	cmp    rax,QWORD PTR [rsp+0x68]
+    2764:	73 38                	jae    279e <__cxa_finalize@plt+0x62e>
+    2766:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    276a:	48 03 44 24 60       	add    rax,QWORD PTR [rsp+0x60]
+    276f:	48 89 d9             	mov    rcx,rbx
+    2772:	8b 54 24 74          	mov    edx,DWORD PTR [rsp+0x74]
+    2776:	48 8b 74 24 18       	mov    rsi,QWORD PTR [rsp+0x18]
+    277b:	48 01 f8             	add    rax,rdi
+    277e:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+    2783:	ff d0                	call   rax
+    2785:	85 c0                	test   eax,eax
+    2787:	74 15                	je     279e <__cxa_finalize@plt+0x62e>
+    2789:	41 8b 44 24 2c       	mov    eax,DWORD PTR [r12+0x2c]
+    278e:	89 44 24 70          	mov    DWORD PTR [rsp+0x70],eax
+    2792:	48 83 6c 24 10 01    	sub    QWORD PTR [rsp+0x10],0x1
+    2798:	0f 85 64 fd ff ff    	jne    2502 <__cxa_finalize@plt+0x392>
+    279e:	48 8d 3d a1 18 00 00 	lea    rdi,[rip+0x18a1]        # 4046 <__cxa_finalize@plt+0x1ed6>
+    27a5:	e8 b6 f8 ff ff       	call   2060 <puts@plt>
+    27aa:	48 8b 74 24 58       	mov    rsi,QWORD PTR [rsp+0x58]
+    27af:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    27b3:	e8 78 f9 ff ff       	call   2130 <munmap@plt>
+    27b8:	e9 54 fa ff ff       	jmp    2211 <__cxa_finalize@plt+0xa1>
+    27bd:	41 8b 56 28          	mov    edx,DWORD PTR [r14+0x28]
+    27c1:	41 8b 46 24          	mov    eax,DWORD PTR [r14+0x24]
+    27c5:	48 8b 4c 24 60       	mov    rcx,QWORD PTR [rsp+0x60]
+    27ca:	85 d2                	test   edx,edx
+    27cc:	74 d0                	je     279e <__cxa_finalize@plt+0x62e>
+    27ce:	4c 8b 64 24 68       	mov    r12,QWORD PTR [rsp+0x68]
+    27d3:	49 39 c4             	cmp    r12,rax
+    27d6:	72 c6                	jb     279e <__cxa_finalize@plt+0x62e>
+    27d8:	89 d3                	mov    ebx,edx
+    27da:	4c 89 e2             	mov    rdx,r12
+    27dd:	48 29 c2             	sub    rdx,rax
+    27e0:	48 39 da             	cmp    rdx,rbx
+    27e3:	72 b9                	jb     279e <__cxa_finalize@plt+0x62e>
+    27e5:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    27e9:	48 8d 34 18          	lea    rsi,[rax+rbx*1]
+    27ed:	48 29 da             	sub    rdx,rbx
+    27f0:	49 29 dc             	sub    r12,rbx
+    27f3:	48 01 f9             	add    rcx,rdi
+    27f6:	48 01 ce             	add    rsi,rcx
+    27f9:	48 8d 3c 01          	lea    rdi,[rcx+rax*1]
+    27fd:	e8 3e f9 ff ff       	call   2140 <memmove@plt>
+    2802:	4c 89 64 24 68       	mov    QWORD PTR [rsp+0x68],r12
+    2807:	eb 89                	jmp    2792 <__cxa_finalize@plt+0x622>
+    2809:	49 63 c4             	movsxd rax,r12d
+    280c:	48 6b c0 34          	imul   rax,rax,0x34
+    2810:	4c 01 e8             	add    rax,r13
+    2813:	44 8b 40 28          	mov    r8d,DWORD PTR [rax+0x28]
+    2817:	8b 50 24             	mov    edx,DWORD PTR [rax+0x24]
+    281a:	45 85 c0             	test   r8d,r8d
+    281d:	0f 84 7b ff ff ff    	je     279e <__cxa_finalize@plt+0x62e>
+    2823:	48 8b 4c 24 68       	mov    rcx,QWORD PTR [rsp+0x68]
+    2828:	48 39 d1             	cmp    rcx,rdx
+    282b:	0f 82 6d ff ff ff    	jb     279e <__cxa_finalize@plt+0x62e>
+    2831:	44 89 c6             	mov    esi,r8d
+    2834:	48 29 d1             	sub    rcx,rdx
+    2837:	48 39 f1             	cmp    rcx,rsi
+    283a:	0f 82 5e ff ff ff    	jb     279e <__cxa_finalize@plt+0x62e>
+    2840:	48 8b 1c 24          	mov    rbx,QWORD PTR [rsp]
+    2844:	48 03 54 24 60       	add    rdx,QWORD PTR [rsp+0x60]
+    2849:	48 89 ee             	mov    rsi,rbp
+    284c:	8b 48 2c             	mov    ecx,DWORD PTR [rax+0x2c]
+    284f:	48 8d 3c 13          	lea    rdi,[rbx+rdx*1]
+    2853:	8b 50 30             	mov    edx,DWORD PTR [rax+0x30]
+    2856:	e8 45 07 00 00       	call   2fa0 <__cxa_finalize@plt+0xe30>
+    285b:	85 c0                	test   eax,eax
+    285d:	0f 85 2f ff ff ff    	jne    2792 <__cxa_finalize@plt+0x622>
+    2863:	e9 36 ff ff ff       	jmp    279e <__cxa_finalize@plt+0x62e>
+    2868:	49 63 c4             	movsxd rax,r12d
+    286b:	4c 8b 54 24 68       	mov    r10,QWORD PTR [rsp+0x68]
+    2870:	48 8b 54 24 60       	mov    rdx,QWORD PTR [rsp+0x60]
+    2875:	48 6b c0 34          	imul   rax,rax,0x34
+    2879:	4c 01 d2             	add    rdx,r10
+    287c:	4c 01 e8             	add    rax,r13
+    287f:	44 8b 58 28          	mov    r11d,DWORD PTR [rax+0x28]
+    2883:	4d 89 d8             	mov    r8,r11
+    2886:	4a 8d 0c 1a          	lea    rcx,[rdx+r11*1]
+    288a:	48 39 4c 24 58       	cmp    QWORD PTR [rsp+0x58],rcx
+    288f:	0f 82 09 ff ff ff    	jb     279e <__cxa_finalize@plt+0x62e>
+    2895:	48 8b 1c 24          	mov    rbx,QWORD PTR [rsp]
+    2899:	8b 48 24             	mov    ecx,DWORD PTR [rax+0x24]
+    289c:	48 89 ee             	mov    rsi,rbp
+    289f:	48 8d 3c 13          	lea    rdi,[rbx+rdx*1]
+    28a3:	8b 50 30             	mov    edx,DWORD PTR [rax+0x30]
+    28a6:	e8 f5 06 00 00       	call   2fa0 <__cxa_finalize@plt+0xe30>
+    28ab:	85 c0                	test   eax,eax
+    28ad:	0f 84 eb fe ff ff    	je     279e <__cxa_finalize@plt+0x62e>
+    28b3:	4d 01 da             	add    r10,r11
+    28b6:	4c 89 54 24 68       	mov    QWORD PTR [rsp+0x68],r10
+    28bb:	e9 d2 fe ff ff       	jmp    2792 <__cxa_finalize@plt+0x622>
+    28c0:	49 63 c4             	movsxd rax,r12d
+    28c3:	4c 8b 54 24 60       	mov    r10,QWORD PTR [rsp+0x60]
+    28c8:	48 6b c0 34          	imul   rax,rax,0x34
+    28cc:	4c 01 e8             	add    rax,r13
+    28cf:	44 8b 58 28          	mov    r11d,DWORD PTR [rax+0x28]
+    28d3:	4d 89 d8             	mov    r8,r11
+    28d6:	4d 39 da             	cmp    r10,r11
+    28d9:	0f 82 bf fe ff ff    	jb     279e <__cxa_finalize@plt+0x62e>
+    28df:	48 8b 1c 24          	mov    rbx,QWORD PTR [rsp]
+    28e3:	4d 29 da             	sub    r10,r11
+    28e6:	8b 48 24             	mov    ecx,DWORD PTR [rax+0x24]
+    28e9:	48 89 ee             	mov    rsi,rbp
+    28ec:	8b 50 30             	mov    edx,DWORD PTR [rax+0x30]
+    28ef:	4a 8d 3c 13          	lea    rdi,[rbx+r10*1]
+    28f3:	e8 a8 06 00 00       	call   2fa0 <__cxa_finalize@plt+0xe30>
+    28f8:	85 c0                	test   eax,eax
+    28fa:	0f 84 9e fe ff ff    	je     279e <__cxa_finalize@plt+0x62e>
+    2900:	4c 01 5c 24 68       	add    QWORD PTR [rsp+0x68],r11
+    2905:	4c 89 54 24 60       	mov    QWORD PTR [rsp+0x60],r10
+    290a:	e9 83 fe ff ff       	jmp    2792 <__cxa_finalize@plt+0x622>
+    290f:	83 7c 24 70 02       	cmp    DWORD PTR [rsp+0x70],0x2
+    2914:	41 8b 46 24          	mov    eax,DWORD PTR [r14+0x24]
+    2918:	48 8b 6c 24 58       	mov    rbp,QWORD PTR [rsp+0x58]
+    291d:	75 21                	jne    2940 <__cxa_finalize@plt+0x7d0>
+    291f:	81 7c 24 74 de c0 37 	cmp    DWORD PTR [rsp+0x74],0x1337c0de
+    2926:	13 
+    2927:	75 17                	jne    2940 <__cxa_finalize@plt+0x7d0>
+    2929:	8b 54 24 78          	mov    edx,DWORD PTR [rsp+0x78]
+    292d:	0b 54 24 7c          	or     edx,DWORD PTR [rsp+0x7c]
+    2931:	09 c2                	or     edx,eax
+    2933:	75 0b                	jne    2940 <__cxa_finalize@plt+0x7d0>
+    2935:	48 81 7c 24 68 8d 02 	cmp    QWORD PTR [rsp+0x68],0x28d
+    293c:	00 00 
+    293e:	74 73                	je     29b3 <__cxa_finalize@plt+0x843>
+    2940:	48 8d 3d ff 16 00 00 	lea    rdi,[rip+0x16ff]        # 4046 <__cxa_finalize@plt+0x1ed6>
+    2947:	e8 14 f7 ff ff       	call   2060 <puts@plt>
+    294c:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    2950:	48 89 ee             	mov    rsi,rbp
+    2953:	e8 d8 f7 ff ff       	call   2130 <munmap@plt>
+    2958:	e9 b4 f8 ff ff       	jmp    2211 <__cxa_finalize@plt+0xa1>
+    295d:	0f 1f 00             	nop    DWORD PTR [rax]
+    2960:	49 83 c7 01          	add    r15,0x1
+    2964:	48 83 c2 34          	add    rdx,0x34
+    2968:	49 81 ff b8 03 00 00 	cmp    r15,0x3b8
+    296f:	0f 85 53 fd ff ff    	jne    26c8 <__cxa_finalize@plt+0x558>
+    2975:	e9 24 fe ff ff       	jmp    279e <__cxa_finalize@plt+0x62e>
+    297a:	31 c0                	xor    eax,eax
+    297c:	e9 14 fb ff ff       	jmp    2495 <__cxa_finalize@plt+0x325>
+    2981:	48 8d 3d be 16 00 00 	lea    rdi,[rip+0x16be]        # 4046 <__cxa_finalize@plt+0x1ed6>
+    2988:	e8 d3 f6 ff ff       	call   2060 <puts@plt>
+    298d:	48 8b 74 24 58       	mov    rsi,QWORD PTR [rsp+0x58]
+    2992:	48 8b 7c 24 50       	mov    rdi,QWORD PTR [rsp+0x50]
+    2997:	e8 94 f7 ff ff       	call   2130 <munmap@plt>
+    299c:	e9 70 f8 ff ff       	jmp    2211 <__cxa_finalize@plt+0xa1>
+    29a1:	be 60 1f 00 00       	mov    esi,0x1f60
+    29a6:	48 89 df             	mov    rdi,rbx
+    29a9:	e8 82 f7 ff ff       	call   2130 <munmap@plt>
+    29ae:	e9 5e f8 ff ff       	jmp    2211 <__cxa_finalize@plt+0xa1>
+    29b3:	4c 8b 3c 24          	mov    r15,QWORD PTR [rsp]
+    29b7:	48 8b 7c 24 60       	mov    rdi,QWORD PTR [rsp+0x60]
+    29bc:	48 89 da             	mov    rdx,rbx
+    29bf:	be 8d 02 00 00       	mov    esi,0x28d
+    29c4:	4c 01 ff             	add    rdi,r15
+    29c7:	e8 54 08 00 00       	call   3220 <__cxa_finalize@plt+0x10b0>
+    29cc:	48 89 df             	mov    rdi,rbx
+    29cf:	ba 20 00 00 00       	mov    edx,0x20
+    29d4:	48 8d 35 39 18 00 00 	lea    rsi,[rip+0x1839]        # 4214 <__cxa_finalize@plt+0x20a4>
+    29db:	e8 e0 f6 ff ff       	call   20c0 <memcmp@plt>
+    29e0:	89 c3                	mov    ebx,eax
+    29e2:	85 c0                	test   eax,eax
+    29e4:	0f 85 56 ff ff ff    	jne    2940 <__cxa_finalize@plt+0x7d0>
+    29ea:	48 8d 3d 63 16 00 00 	lea    rdi,[rip+0x1663]        # 4054 <__cxa_finalize@plt+0x1ee4>
+    29f1:	e8 6a f6 ff ff       	call   2060 <puts@plt>
+    29f6:	48 89 ee             	mov    rsi,rbp
+    29f9:	4c 89 ff             	mov    rdi,r15
+    29fc:	e8 2f f7 ff ff       	call   2130 <munmap@plt>
+    2a01:	e9 10 f8 ff ff       	jmp    2216 <__cxa_finalize@plt+0xa6>
+    2a06:	48 8d 9c 24 b0 00 00 	lea    rbx,[rsp+0xb0]
+    2a0d:	00 
+    2a0e:	31 c0                	xor    eax,eax
+    2a10:	48 89 14 24          	mov    QWORD PTR [rsp],rdx
+    2a14:	31 d2                	xor    edx,edx
+    2a16:	48 89 de             	mov    rsi,rbx
+    2a19:	48 8d 3d 40 05 00 00 	lea    rdi,[rip+0x540]        # 2f60 <__cxa_finalize@plt+0xdf0>
+    2a20:	89 94 24 b8 00 00 00 	mov    DWORD PTR [rsp+0xb8],edx
+    2a27:	48 89 84 24 b0 00 00 	mov    QWORD PTR [rsp+0xb0],rax
+    2a2e:	00 
+    2a2f:	e8 0c f6 ff ff       	call   2040 <dl_iterate_phdr@plt>
+    2a34:	48 8b 14 24          	mov    rdx,QWORD PTR [rsp]
+    2a38:	85 c0                	test   eax,eax
+    2a3a:	0f 8e 35 f9 ff ff    	jle    2375 <__cxa_finalize@plt+0x205>
+    2a40:	83 bc 24 b8 00 00 00 	cmp    DWORD PTR [rsp+0xb8],0x0
+    2a47:	00 
+    2a48:	0f 84 27 f9 ff ff    	je     2375 <__cxa_finalize@plt+0x205>
+    2a4e:	48 8b 42 10          	mov    rax,QWORD PTR [rdx+0x10]
+    2a52:	48 03 84 24 b0 00 00 	add    rax,QWORD PTR [rsp+0xb0]
+    2a59:	00 
+    2a5a:	e9 4a f9 ff ff       	jmp    23a9 <__cxa_finalize@plt+0x239>
+    2a5f:	90                   	nop
+    2a60:	31 ed                	xor    ebp,ebp
+    2a62:	49 89 d1             	mov    r9,rdx
+    2a65:	5e                   	pop    rsi
+    2a66:	48 89 e2             	mov    rdx,rsp
+    2a69:	48 83 e4 f0          	and    rsp,0xfffffffffffffff0
+    2a6d:	50                   	push   rax
+    2a6e:	54                   	push   rsp
+    2a6f:	45 31 c0             	xor    r8d,r8d
+    2a72:	31 c9                	xor    ecx,ecx
+    2a74:	48 8d 3d 05 f7 ff ff 	lea    rdi,[rip+0xfffffffffffff705]        # 2180 <__cxa_finalize@plt+0x10>
+    2a7b:	ff 15 2f f5 00 00    	call   QWORD PTR [rip+0xf52f]        # 11fb0 <__cxa_finalize@plt+0xfe40>
+    2a81:	f4                   	hlt
+    2a82:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    2a89:	00 00 00 
+    2a8c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2a90:	48 8d 3d 19 f6 00 00 	lea    rdi,[rip+0xf619]        # 120b0 <__cxa_finalize@plt+0xff40>
+    2a97:	48 8d 05 12 f6 00 00 	lea    rax,[rip+0xf612]        # 120b0 <__cxa_finalize@plt+0xff40>
+    2a9e:	48 39 f8             	cmp    rax,rdi
+    2aa1:	74 15                	je     2ab8 <__cxa_finalize@plt+0x948>
+    2aa3:	48 8b 05 0e f5 00 00 	mov    rax,QWORD PTR [rip+0xf50e]        # 11fb8 <__cxa_finalize@plt+0xfe48>
+    2aaa:	48 85 c0             	test   rax,rax
+    2aad:	74 09                	je     2ab8 <__cxa_finalize@plt+0x948>
+    2aaf:	ff e0                	jmp    rax
+    2ab1:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2ab8:	c3                   	ret
+    2ab9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2ac0:	48 8d 3d e9 f5 00 00 	lea    rdi,[rip+0xf5e9]        # 120b0 <__cxa_finalize@plt+0xff40>
+    2ac7:	48 8d 35 e2 f5 00 00 	lea    rsi,[rip+0xf5e2]        # 120b0 <__cxa_finalize@plt+0xff40>
+    2ace:	48 29 fe             	sub    rsi,rdi
+    2ad1:	48 89 f0             	mov    rax,rsi
+    2ad4:	48 c1 ee 3f          	shr    rsi,0x3f
+    2ad8:	48 c1 f8 03          	sar    rax,0x3
+    2adc:	48 01 c6             	add    rsi,rax
+    2adf:	48 d1 fe             	sar    rsi,1
+    2ae2:	74 14                	je     2af8 <__cxa_finalize@plt+0x988>
+    2ae4:	48 8b 05 dd f4 00 00 	mov    rax,QWORD PTR [rip+0xf4dd]        # 11fc8 <__cxa_finalize@plt+0xfe58>
+    2aeb:	48 85 c0             	test   rax,rax
+    2aee:	74 08                	je     2af8 <__cxa_finalize@plt+0x988>
+    2af0:	ff e0                	jmp    rax
+    2af2:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    2af8:	c3                   	ret
+    2af9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2b00:	f3 0f 1e fa          	endbr64
+    2b04:	80 3d cd f5 00 00 00 	cmp    BYTE PTR [rip+0xf5cd],0x0        # 120d8 <stdin@GLIBC_2.2.5+0x8>
+    2b0b:	75 2b                	jne    2b38 <__cxa_finalize@plt+0x9c8>
+    2b0d:	55                   	push   rbp
+    2b0e:	48 83 3d ba f4 00 00 	cmp    QWORD PTR [rip+0xf4ba],0x0        # 11fd0 <__cxa_finalize@plt+0xfe60>
+    2b15:	00 
+    2b16:	48 89 e5             	mov    rbp,rsp
+    2b19:	74 0c                	je     2b27 <__cxa_finalize@plt+0x9b7>
+    2b1b:	48 8b 3d 86 f5 00 00 	mov    rdi,QWORD PTR [rip+0xf586]        # 120a8 <__cxa_finalize@plt+0xff38>
+    2b22:	e8 49 f6 ff ff       	call   2170 <__cxa_finalize@plt>
+    2b27:	e8 64 ff ff ff       	call   2a90 <__cxa_finalize@plt+0x920>
+    2b2c:	c6 05 a5 f5 00 00 01 	mov    BYTE PTR [rip+0xf5a5],0x1        # 120d8 <stdin@GLIBC_2.2.5+0x8>
+    2b33:	5d                   	pop    rbp
+    2b34:	c3                   	ret
+    2b35:	0f 1f 00             	nop    DWORD PTR [rax]
+    2b38:	c3                   	ret
+    2b39:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2b40:	f3 0f 1e fa          	endbr64
+    2b44:	e9 77 ff ff ff       	jmp    2ac0 <__cxa_finalize@plt+0x950>
+    2b49:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2b50:	41 57                	push   r15
+    2b52:	41 56                	push   r14
+    2b54:	41 55                	push   r13
+    2b56:	41 54                	push   r12
+    2b58:	49 89 fc             	mov    r12,rdi
+    2b5b:	55                   	push   rbp
+    2b5c:	53                   	push   rbx
+    2b5d:	48 81 ec b0 00 00 00 	sub    rsp,0xb0
+    2b64:	f3 0f 6f 16          	movdqu xmm2,XMMWORD PTR [rsi]
+    2b68:	66 0f 6f 05 40 db 00 	movdqa xmm0,XMMWORD PTR [rip+0xdb40]        # 106b0 <__cxa_finalize@plt+0xe540>
+    2b6f:	00 
+    2b70:	f3 0f 6f 66 10       	movdqu xmm4,XMMWORD PTR [rsi+0x10]
+    2b75:	f3 0f 6f 5e 20       	movdqu xmm3,XMMWORD PTR [rsi+0x20]
+    2b7a:	48 8d 44 24 e8       	lea    rax,[rsp-0x18]
+    2b7f:	48 8d 94 24 a8 00 00 	lea    rdx,[rsp+0xa8]
+    2b86:	00 
+    2b87:	66 0f 6f c8          	movdqa xmm1,xmm0
+    2b8b:	66 0f 6f f0          	movdqa xmm6,xmm0
+    2b8f:	f3 0f 6f 6e 30       	movdqu xmm5,XMMWORD PTR [rsi+0x30]
+    2b94:	66 0f db f4          	pand   xmm6,xmm4
+    2b98:	66 0f 71 d4 08       	psrlw  xmm4,0x8
+    2b9d:	66 0f db ca          	pand   xmm1,xmm2
+    2ba1:	66 0f 71 d2 08       	psrlw  xmm2,0x8
+    2ba6:	66 0f 67 ce          	packuswb xmm1,xmm6
+    2baa:	66 0f 6f f0          	movdqa xmm6,xmm0
+    2bae:	66 0f 67 d4          	packuswb xmm2,xmm4
+    2bb2:	66 0f 6f e0          	movdqa xmm4,xmm0
+    2bb6:	66 0f db f5          	pand   xmm6,xmm5
+    2bba:	66 0f db e3          	pand   xmm4,xmm3
+    2bbe:	66 0f 71 d5 08       	psrlw  xmm5,0x8
+    2bc3:	66 0f 71 d3 08       	psrlw  xmm3,0x8
+    2bc8:	66 0f 67 e6          	packuswb xmm4,xmm6
+    2bcc:	66 0f 6f f0          	movdqa xmm6,xmm0
+    2bd0:	66 0f 67 dd          	packuswb xmm3,xmm5
+    2bd4:	66 0f 6f e8          	movdqa xmm5,xmm0
+    2bd8:	66 0f db f4          	pand   xmm6,xmm4
+    2bdc:	66 0f db e9          	pand   xmm5,xmm1
+    2be0:	66 0f 71 d4 08       	psrlw  xmm4,0x8
+    2be5:	66 0f 71 d1 08       	psrlw  xmm1,0x8
+    2bea:	66 0f 67 ee          	packuswb xmm5,xmm6
+    2bee:	66 0f 67 cc          	packuswb xmm1,xmm4
+    2bf2:	66 0f 6f e0          	movdqa xmm4,xmm0
+    2bf6:	66 0f db c3          	pand   xmm0,xmm3
+    2bfa:	66 0f db e2          	pand   xmm4,xmm2
+    2bfe:	66 0f 71 d3 08       	psrlw  xmm3,0x8
+    2c03:	66 44 0f 6f d5       	movdqa xmm10,xmm5
+    2c08:	66 0f 71 d2 08       	psrlw  xmm2,0x8
+    2c0d:	66 0f 67 e0          	packuswb xmm4,xmm0
+    2c11:	66 0f ef c0          	pxor   xmm0,xmm0
+    2c15:	66 0f 67 d3          	packuswb xmm2,xmm3
+    2c19:	66 0f 68 e8          	punpckhbw xmm5,xmm0
+    2c1d:	66 0f 6f f4          	movdqa xmm6,xmm4
+    2c21:	66 0f 6f f9          	movdqa xmm7,xmm1
+    2c25:	66 0f 68 e0          	punpckhbw xmm4,xmm0
+    2c29:	66 44 0f 6f ca       	movdqa xmm9,xmm2
+    2c2e:	66 0f ef db          	pxor   xmm3,xmm3
+    2c32:	66 44 0f 60 d0       	punpcklbw xmm10,xmm0
+    2c37:	66 0f 60 f0          	punpcklbw xmm6,xmm0
+    2c3b:	66 44 0f 60 c8       	punpcklbw xmm9,xmm0
+    2c40:	66 0f 68 d0          	punpckhbw xmm2,xmm0
+    2c44:	66 0f 60 f8          	punpcklbw xmm7,xmm0
+    2c48:	66 0f 68 c8          	punpckhbw xmm1,xmm0
+    2c4c:	66 44 0f 6f c5       	movdqa xmm8,xmm5
+    2c51:	66 0f 6f c4          	movdqa xmm0,xmm4
+    2c55:	66 0f 69 c3          	punpckhwd xmm0,xmm3
+    2c59:	66 44 0f 69 c3       	punpckhwd xmm8,xmm3
+    2c5e:	66 44 0f 6f da       	movdqa xmm11,xmm2
+    2c63:	66 0f 71 f1 08       	psllw  xmm1,0x8
+    2c68:	66 41 0f 72 f0 18    	pslld  xmm8,0x18
+    2c6e:	66 44 0f 69 db       	punpckhwd xmm11,xmm3
+    2c73:	66 0f 72 f0 10       	pslld  xmm0,0x10
+    2c78:	66 0f 71 f7 08       	psllw  xmm7,0x8
+    2c7d:	66 45 0f 6f e1       	movdqa xmm12,xmm9
+    2c82:	66 41 0f eb c0       	por    xmm0,xmm8
+    2c87:	66 44 0f 6f c1       	movdqa xmm8,xmm1
+    2c8c:	66 0f 61 e3          	punpcklwd xmm4,xmm3
+    2c90:	66 44 0f 69 c3       	punpckhwd xmm8,xmm3
+    2c95:	66 0f 61 eb          	punpcklwd xmm5,xmm3
+    2c99:	66 44 0f 61 e3       	punpcklwd xmm12,xmm3
+    2c9e:	66 45 0f eb c3       	por    xmm8,xmm11
+    2ca3:	66 45 0f 6f da       	movdqa xmm11,xmm10
+    2ca8:	66 44 0f 69 d3       	punpckhwd xmm10,xmm3
+    2cad:	66 41 0f eb c0       	por    xmm0,xmm8
+    2cb2:	66 44 0f 6f c6       	movdqa xmm8,xmm6
+    2cb7:	66 44 0f 61 db       	punpcklwd xmm11,xmm3
+    2cbc:	66 44 0f 61 c3       	punpcklwd xmm8,xmm3
+    2cc1:	66 41 0f 72 f3 18    	pslld  xmm11,0x18
+    2cc7:	66 0f 69 f3          	punpckhwd xmm6,xmm3
+    2ccb:	0f 29 44 24 d8       	movaps XMMWORD PTR [rsp-0x28],xmm0
+    2cd0:	66 41 0f 72 f0 10    	pslld  xmm8,0x10
+    2cd6:	66 0f 72 f6 10       	pslld  xmm6,0x10
+    2cdb:	66 44 0f 69 cb       	punpckhwd xmm9,xmm3
+    2ce0:	66 0f 73 d8 08       	psrldq xmm0,0x8
+    2ce5:	66 45 0f eb c3       	por    xmm8,xmm11
+    2cea:	66 44 0f 6f df       	movdqa xmm11,xmm7
+    2cef:	66 0f 61 d3          	punpcklwd xmm2,xmm3
+    2cf3:	66 44 0f 61 db       	punpcklwd xmm11,xmm3
+    2cf8:	66 41 0f 72 f2 18    	pslld  xmm10,0x18
+    2cfe:	66 0f 69 fb          	punpckhwd xmm7,xmm3
+    2d02:	66 0f 72 f4 10       	pslld  xmm4,0x10
+    2d07:	66 0f 72 f5 18       	pslld  xmm5,0x18
+    2d0c:	66 0f 61 cb          	punpcklwd xmm1,xmm3
+    2d10:	66 45 0f eb dc       	por    xmm11,xmm12
+    2d15:	66 41 0f eb f2       	por    xmm6,xmm10
+    2d1a:	66 41 0f eb f9       	por    xmm7,xmm9
+    2d1f:	66 0f eb e5          	por    xmm4,xmm5
+    2d23:	66 0f eb ca          	por    xmm1,xmm2
+    2d27:	66 45 0f eb c3       	por    xmm8,xmm11
+    2d2c:	66 0f eb f7          	por    xmm6,xmm7
+    2d30:	66 0f eb cc          	por    xmm1,xmm4
+    2d34:	44 0f 29 44 24 a8    	movaps XMMWORD PTR [rsp-0x58],xmm8
+    2d3a:	0f 29 74 24 b8       	movaps XMMWORD PTR [rsp-0x48],xmm6
+    2d3f:	0f 29 4c 24 c8       	movaps XMMWORD PTR [rsp-0x38],xmm1
+    2d44:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    2d48:	f3 0f 7e 50 c4       	movq   xmm2,QWORD PTR [rax-0x3c]
+    2d4d:	48 83 c0 08          	add    rax,0x8
+    2d51:	66 0f 6f ca          	movdqa xmm1,xmm2
+    2d55:	66 0f 6f da          	movdqa xmm3,xmm2
+    2d59:	66 0f 6f e2          	movdqa xmm4,xmm2
+    2d5d:	66 0f 72 d3 12       	psrld  xmm3,0x12
+    2d62:	66 0f 72 f1 0e       	pslld  xmm1,0xe
+    2d67:	66 0f eb cb          	por    xmm1,xmm3
+    2d6b:	66 0f 72 d4 07       	psrld  xmm4,0x7
+    2d70:	66 0f 6f da          	movdqa xmm3,xmm2
+    2d74:	66 0f 72 f3 19       	pslld  xmm3,0x19
+    2d79:	66 0f 72 d2 03       	psrld  xmm2,0x3
+    2d7e:	66 0f eb dc          	por    xmm3,xmm4
+    2d82:	66 0f 6f e0          	movdqa xmm4,xmm0
+    2d86:	66 0f ef cb          	pxor   xmm1,xmm3
+    2d8a:	66 0f 72 d4 11       	psrld  xmm4,0x11
+    2d8f:	66 0f 6f d8          	movdqa xmm3,xmm0
+    2d93:	66 0f ef ca          	pxor   xmm1,xmm2
+    2d97:	66 0f 72 d3 13       	psrld  xmm3,0x13
+    2d9c:	66 0f 6f d0          	movdqa xmm2,xmm0
+    2da0:	66 0f 72 f2 0d       	pslld  xmm2,0xd
+    2da5:	66 0f eb d3          	por    xmm2,xmm3
+    2da9:	66 0f 6f d8          	movdqa xmm3,xmm0
+    2dad:	66 0f 72 f3 0f       	pslld  xmm3,0xf
+    2db2:	66 0f 72 d0 0a       	psrld  xmm0,0xa
+    2db7:	66 0f eb dc          	por    xmm3,xmm4
+    2dbb:	66 0f ef d3          	pxor   xmm2,xmm3
+    2dbf:	66 0f ef d0          	pxor   xmm2,xmm0
+    2dc3:	f3 0f 7e 40 dc       	movq   xmm0,QWORD PTR [rax-0x24]
+    2dc8:	66 0f fe ca          	paddd  xmm1,xmm2
+    2dcc:	f3 0f 7e 50 b8       	movq   xmm2,QWORD PTR [rax-0x48]
+    2dd1:	66 0f fe c2          	paddd  xmm0,xmm2
+    2dd5:	66 0f fe c1          	paddd  xmm0,xmm1
+    2dd9:	66 0f d6 40 f8       	movq   QWORD PTR [rax-0x8],xmm0
+    2dde:	48 39 c2             	cmp    rdx,rax
+    2de1:	0f 85 61 ff ff ff    	jne    2d48 <__cxa_finalize@plt+0xbd8>
+    2de7:	45 8b 7c 24 40       	mov    r15d,DWORD PTR [r12+0x40]
+    2dec:	41 8b 44 24 5c       	mov    eax,DWORD PTR [r12+0x5c]
+    2df1:	31 ff                	xor    edi,edi
+    2df3:	4c 8d 2d 86 12 00 00 	lea    r13,[rip+0x1286]        # 4080 <__cxa_finalize@plt+0x1f10>
+    2dfa:	45 8b 4c 24 44       	mov    r9d,DWORD PTR [r12+0x44]
+    2dff:	45 8b 44 24 48       	mov    r8d,DWORD PTR [r12+0x48]
+    2e04:	48 8d 6c 24 a8       	lea    rbp,[rsp-0x58]
+    2e09:	41 8b 5c 24 4c       	mov    ebx,DWORD PTR [r12+0x4c]
+    2e0e:	41 8b 4c 24 50       	mov    ecx,DWORD PTR [r12+0x50]
+    2e13:	89 44 24 a0          	mov    DWORD PTR [rsp-0x60],eax
+    2e17:	89 c2                	mov    edx,eax
+    2e19:	45 8b 5c 24 54       	mov    r11d,DWORD PTR [r12+0x54]
+    2e1e:	45 8b 54 24 58       	mov    r10d,DWORD PTR [r12+0x58]
+    2e23:	44 89 4c 24 88       	mov    DWORD PTR [rsp-0x78],r9d
+    2e28:	44 89 fe             	mov    esi,r15d
+    2e2b:	44 89 44 24 8c       	mov    DWORD PTR [rsp-0x74],r8d
+    2e30:	89 5c 24 90          	mov    DWORD PTR [rsp-0x70],ebx
+    2e34:	89 4c 24 94          	mov    DWORD PTR [rsp-0x6c],ecx
+    2e38:	44 89 5c 24 98       	mov    DWORD PTR [rsp-0x68],r11d
+    2e3d:	44 89 54 24 9c       	mov    DWORD PTR [rsp-0x64],r10d
+    2e42:	44 89 7c 24 a4       	mov    DWORD PTR [rsp-0x5c],r15d
+    2e47:	eb 18                	jmp    2e61 <__cxa_finalize@plt+0xcf1>
+    2e49:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    2e50:	45 89 da             	mov    r10d,r11d
+    2e53:	45 89 c8             	mov    r8d,r9d
+    2e56:	41 89 cb             	mov    r11d,ecx
+    2e59:	41 89 f1             	mov    r9d,esi
+    2e5c:	44 89 f1             	mov    ecx,r14d
+    2e5f:	89 c6                	mov    esi,eax
+    2e61:	89 c8                	mov    eax,ecx
+    2e63:	41 89 ce             	mov    r14d,ecx
+    2e66:	41 89 cf             	mov    r15d,ecx
+    2e69:	41 c1 ce 0b          	ror    r14d,0xb
+    2e6d:	c1 c8 06             	ror    eax,0x6
+    2e70:	45 21 df             	and    r15d,r11d
+    2e73:	44 31 f0             	xor    eax,r14d
+    2e76:	41 89 ce             	mov    r14d,ecx
+    2e79:	41 c1 c6 07          	rol    r14d,0x7
+    2e7d:	44 31 f0             	xor    eax,r14d
+    2e80:	44 8b 74 bd 00       	mov    r14d,DWORD PTR [rbp+rdi*4+0x0]
+    2e85:	45 03 74 bd 00       	add    r14d,DWORD PTR [r13+rdi*4+0x0]
+    2e8a:	48 83 c7 01          	add    rdi,0x1
+    2e8e:	44 01 f0             	add    eax,r14d
+    2e91:	41 89 ce             	mov    r14d,ecx
+    2e94:	41 f7 d6             	not    r14d
+    2e97:	45 21 d6             	and    r14d,r10d
+    2e9a:	45 31 fe             	xor    r14d,r15d
+    2e9d:	45 89 cf             	mov    r15d,r9d
+    2ea0:	44 01 f0             	add    eax,r14d
+    2ea3:	41 89 f6             	mov    r14d,esi
+    2ea6:	45 21 c7             	and    r15d,r8d
+    2ea9:	01 d0                	add    eax,edx
+    2eab:	89 f2                	mov    edx,esi
+    2ead:	41 c1 ce 0d          	ror    r14d,0xd
+    2eb1:	c1 ca 02             	ror    edx,0x2
+    2eb4:	44 31 f2             	xor    edx,r14d
+    2eb7:	41 89 f6             	mov    r14d,esi
+    2eba:	41 c1 c6 0a          	rol    r14d,0xa
+    2ebe:	44 31 f2             	xor    edx,r14d
+    2ec1:	45 89 ce             	mov    r14d,r9d
+    2ec4:	45 31 c6             	xor    r14d,r8d
+    2ec7:	41 21 f6             	and    r14d,esi
+    2eca:	45 31 fe             	xor    r14d,r15d
+    2ecd:	44 01 f2             	add    edx,r14d
+    2ed0:	44 8d 34 18          	lea    r14d,[rax+rbx*1]
+    2ed4:	44 89 c3             	mov    ebx,r8d
+    2ed7:	01 d0                	add    eax,edx
+    2ed9:	44 89 d2             	mov    edx,r10d
+    2edc:	48 83 ff 40          	cmp    rdi,0x40
+    2ee0:	0f 85 6a ff ff ff    	jne    2e50 <__cxa_finalize@plt+0xce0>
+    2ee6:	44 8b 7c 24 a4       	mov    r15d,DWORD PTR [rsp-0x5c]
+    2eeb:	41 01 c7             	add    r15d,eax
+    2eee:	8b 44 24 88          	mov    eax,DWORD PTR [rsp-0x78]
+    2ef2:	45 89 7c 24 40       	mov    DWORD PTR [r12+0x40],r15d
+    2ef7:	01 f0                	add    eax,esi
+    2ef9:	41 89 44 24 44       	mov    DWORD PTR [r12+0x44],eax
+    2efe:	8b 44 24 8c          	mov    eax,DWORD PTR [rsp-0x74]
+    2f02:	44 01 c8             	add    eax,r9d
+    2f05:	41 89 44 24 48       	mov    DWORD PTR [r12+0x48],eax
+    2f0a:	8b 44 24 90          	mov    eax,DWORD PTR [rsp-0x70]
+    2f0e:	44 01 c0             	add    eax,r8d
+    2f11:	41 89 44 24 4c       	mov    DWORD PTR [r12+0x4c],eax
+    2f16:	8b 44 24 94          	mov    eax,DWORD PTR [rsp-0x6c]
+    2f1a:	44 01 f0             	add    eax,r14d
+    2f1d:	41 89 44 24 50       	mov    DWORD PTR [r12+0x50],eax
+    2f22:	8b 44 24 98          	mov    eax,DWORD PTR [rsp-0x68]
+    2f26:	01 c8                	add    eax,ecx
+    2f28:	41 89 44 24 54       	mov    DWORD PTR [r12+0x54],eax
+    2f2d:	8b 44 24 9c          	mov    eax,DWORD PTR [rsp-0x64]
+    2f31:	44 01 d8             	add    eax,r11d
+    2f34:	41 89 44 24 58       	mov    DWORD PTR [r12+0x58],eax
+    2f39:	8b 44 24 a0          	mov    eax,DWORD PTR [rsp-0x60]
+    2f3d:	44 01 d0             	add    eax,r10d
+    2f40:	41 89 44 24 5c       	mov    DWORD PTR [r12+0x5c],eax
+    2f45:	48 81 c4 b0 00 00 00 	add    rsp,0xb0
+    2f4c:	5b                   	pop    rbx
+    2f4d:	5d                   	pop    rbp
+    2f4e:	41 5c                	pop    r12
+    2f50:	41 5d                	pop    r13
+    2f52:	41 5e                	pop    r14
+    2f54:	41 5f                	pop    r15
+    2f56:	c3                   	ret
+    2f57:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    2f5e:	00 00 
+    2f60:	8b 42 08             	mov    eax,DWORD PTR [rdx+0x8]
+    2f63:	85 c0                	test   eax,eax
+    2f65:	75 26                	jne    2f8d <__cxa_finalize@plt+0xe1d>
+    2f67:	48 8b 4f 08          	mov    rcx,QWORD PTR [rdi+0x8]
+    2f6b:	48 85 c9             	test   rcx,rcx
+    2f6e:	74 10                	je     2f80 <__cxa_finalize@plt+0xe10>
+    2f70:	80 39 00             	cmp    BYTE PTR [rcx],0x0
+    2f73:	74 0b                	je     2f80 <__cxa_finalize@plt+0xe10>
+    2f75:	c3                   	ret
+    2f76:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    2f7d:	00 00 00 
+    2f80:	48 8b 07             	mov    rax,QWORD PTR [rdi]
+    2f83:	c7 42 08 01 00 00 00 	mov    DWORD PTR [rdx+0x8],0x1
+    2f8a:	48 89 02             	mov    QWORD PTR [rdx],rax
+    2f8d:	b8 01 00 00 00       	mov    eax,0x1
+    2f92:	c3                   	ret
+    2f93:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    2f9a:	00 00 00 00 
+    2f9e:	66 90                	xchg   ax,ax
+    2fa0:	49 89 f1             	mov    r9,rsi
+    2fa3:	83 fa 7c             	cmp    edx,0x7c
+    2fa6:	77 60                	ja     3008 <__cxa_finalize@plt+0xe98>
+    2fa8:	45 85 c0             	test   r8d,r8d
+    2fab:	74 5b                	je     3008 <__cxa_finalize@plt+0xe98>
+    2fad:	89 d2                	mov    edx,edx
+    2faf:	48 8d 05 4a e6 00 00 	lea    rax,[rip+0xe64a]        # 11600 <__cxa_finalize@plt+0xf490>
+    2fb6:	48 c1 e2 04          	shl    rdx,0x4
+    2fba:	48 01 c2             	add    rdx,rax
+    2fbd:	31 c0                	xor    eax,eax
+    2fbf:	8b 72 04             	mov    esi,DWORD PTR [rdx+0x4]
+    2fc2:	39 ce                	cmp    esi,ecx
+    2fc4:	72 44                	jb     300a <__cxa_finalize@plt+0xe9a>
+    2fc6:	29 ce                	sub    esi,ecx
+    2fc8:	44 39 c6             	cmp    esi,r8d
+    2fcb:	72 3d                	jb     300a <__cxa_finalize@plt+0xe9a>
+    2fcd:	89 ce                	mov    esi,ecx
+    2fcf:	44 89 c1             	mov    ecx,r8d
+    2fd2:	4c 8b 42 08          	mov    r8,QWORD PTR [rdx+0x8]
+    2fd6:	31 c0                	xor    eax,eax
+    2fd8:	49 01 f0             	add    r8,rsi
+    2fdb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    2fe0:	48 8d 14 30          	lea    rdx,[rax+rsi*1]
+    2fe4:	83 e2 1f             	and    edx,0x1f
+    2fe7:	41 0f b6 54 11 30    	movzx  edx,BYTE PTR [r9+rdx*1+0x30]
+    2fed:	41 32 14 00          	xor    dl,BYTE PTR [r8+rax*1]
+    2ff1:	88 14 07             	mov    BYTE PTR [rdi+rax*1],dl
+    2ff4:	48 83 c0 01          	add    rax,0x1
+    2ff8:	48 39 c8             	cmp    rax,rcx
+    2ffb:	72 e3                	jb     2fe0 <__cxa_finalize@plt+0xe70>
+    2ffd:	b8 01 00 00 00       	mov    eax,0x1
+    3002:	c3                   	ret
+    3003:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    3008:	31 c0                	xor    eax,eax
+    300a:	c3                   	ret
+    300b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    3010:	41 54                	push   r12
+    3012:	55                   	push   rbp
+    3013:	48 89 f5             	mov    rbp,rsi
+    3016:	53                   	push   rbx
+    3017:	4c 8b 67 68          	mov    r12,QWORD PTR [rdi+0x68]
+    301b:	48 89 fb             	mov    rbx,rdi
+    301e:	42 c6 04 27 80       	mov    BYTE PTR [rdi+r12*1],0x80
+    3023:	49 8d 44 24 01       	lea    rax,[r12+0x1]
+    3028:	49 83 fc 37          	cmp    r12,0x37
+    302c:	0f 87 ae 00 00 00    	ja     30e0 <__cxa_finalize@plt+0xf70>
+    3032:	48 83 f8 38          	cmp    rax,0x38
+    3036:	74 28                	je     3060 <__cxa_finalize@plt+0xef0>
+    3038:	ba 37 00 00 00       	mov    edx,0x37
+    303d:	48 01 f8             	add    rax,rdi
+    3040:	31 ff                	xor    edi,edi
+    3042:	4c 29 e2             	sub    rdx,r12
+    3045:	83 fa 08             	cmp    edx,0x8
+    3048:	0f 83 22 01 00 00    	jae    3170 <__cxa_finalize@plt+0x1000>
+    304e:	f6 c2 04             	test   dl,0x4
+    3051:	0f 85 b0 01 00 00    	jne    3207 <__cxa_finalize@plt+0x1097>
+    3057:	85 d2                	test   edx,edx
+    3059:	0f 85 59 01 00 00    	jne    31b8 <__cxa_finalize@plt+0x1048>
+    305f:	90                   	nop
+    3060:	48 8b 43 60          	mov    rax,QWORD PTR [rbx+0x60]
+    3064:	48 89 de             	mov    rsi,rbx
+    3067:	48 89 df             	mov    rdi,rbx
+    306a:	4a 8d 04 e0          	lea    rax,[rax+r12*8]
+    306e:	48 89 43 60          	mov    QWORD PTR [rbx+0x60],rax
+    3072:	48 0f c8             	bswap  rax
+    3075:	48 89 43 38          	mov    QWORD PTR [rbx+0x38],rax
+    3079:	e8 d2 fa ff ff       	call   2b50 <__cxa_finalize@plt+0x9e0>
+    307e:	48 89 e8             	mov    rax,rbp
+    3081:	b9 18 00 00 00       	mov    ecx,0x18
+    3086:	8b 53 40             	mov    edx,DWORD PTR [rbx+0x40]
+    3089:	48 83 c0 01          	add    rax,0x1
+    308d:	d3 ea                	shr    edx,cl
+    308f:	88 50 ff             	mov    BYTE PTR [rax-0x1],dl
+    3092:	8b 53 44             	mov    edx,DWORD PTR [rbx+0x44]
+    3095:	d3 ea                	shr    edx,cl
+    3097:	88 50 03             	mov    BYTE PTR [rax+0x3],dl
+    309a:	8b 53 48             	mov    edx,DWORD PTR [rbx+0x48]
+    309d:	d3 ea                	shr    edx,cl
+    309f:	88 50 07             	mov    BYTE PTR [rax+0x7],dl
+    30a2:	8b 53 4c             	mov    edx,DWORD PTR [rbx+0x4c]
+    30a5:	d3 ea                	shr    edx,cl
+    30a7:	88 50 0b             	mov    BYTE PTR [rax+0xb],dl
+    30aa:	8b 53 50             	mov    edx,DWORD PTR [rbx+0x50]
+    30ad:	d3 ea                	shr    edx,cl
+    30af:	88 50 0f             	mov    BYTE PTR [rax+0xf],dl
+    30b2:	8b 53 54             	mov    edx,DWORD PTR [rbx+0x54]
+    30b5:	d3 ea                	shr    edx,cl
+    30b7:	88 50 13             	mov    BYTE PTR [rax+0x13],dl
+    30ba:	8b 53 58             	mov    edx,DWORD PTR [rbx+0x58]
+    30bd:	d3 ea                	shr    edx,cl
+    30bf:	88 50 17             	mov    BYTE PTR [rax+0x17],dl
+    30c2:	8b 53 5c             	mov    edx,DWORD PTR [rbx+0x5c]
+    30c5:	d3 ea                	shr    edx,cl
+    30c7:	83 e9 08             	sub    ecx,0x8
+    30ca:	88 50 1b             	mov    BYTE PTR [rax+0x1b],dl
+    30cd:	83 f9 f8             	cmp    ecx,0xfffffff8
+    30d0:	75 b4                	jne    3086 <__cxa_finalize@plt+0xf16>
+    30d2:	5b                   	pop    rbx
+    30d3:	5d                   	pop    rbp
+    30d4:	41 5c                	pop    r12
+    30d6:	c3                   	ret
+    30d7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    30de:	00 00 
+    30e0:	48 83 f8 3f          	cmp    rax,0x3f
+    30e4:	77 23                	ja     3109 <__cxa_finalize@plt+0xf99>
+    30e6:	ba 3f 00 00 00       	mov    edx,0x3f
+    30eb:	48 01 f8             	add    rax,rdi
+    30ee:	31 ff                	xor    edi,edi
+    30f0:	4c 29 e2             	sub    rdx,r12
+    30f3:	83 fa 08             	cmp    edx,0x8
+    30f6:	73 38                	jae    3130 <__cxa_finalize@plt+0xfc0>
+    30f8:	f6 c2 04             	test   dl,0x4
+    30fb:	0f 85 f1 00 00 00    	jne    31f2 <__cxa_finalize@plt+0x1082>
+    3101:	85 d2                	test   edx,edx
+    3103:	0f 85 cf 00 00 00    	jne    31d8 <__cxa_finalize@plt+0x1068>
+    3109:	48 89 de             	mov    rsi,rbx
+    310c:	48 89 df             	mov    rdi,rbx
+    310f:	e8 3c fa ff ff       	call   2b50 <__cxa_finalize@plt+0x9e0>
+    3114:	66 0f ef c0          	pxor   xmm0,xmm0
+    3118:	48 c7 43 30 00 00 00 	mov    QWORD PTR [rbx+0x30],0x0
+    311f:	00 
+    3120:	0f 11 03             	movups XMMWORD PTR [rbx],xmm0
+    3123:	0f 11 43 10          	movups XMMWORD PTR [rbx+0x10],xmm0
+    3127:	0f 11 43 20          	movups XMMWORD PTR [rbx+0x20],xmm0
+    312b:	e9 30 ff ff ff       	jmp    3060 <__cxa_finalize@plt+0xef0>
+    3130:	89 d1                	mov    ecx,edx
+    3132:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+    3139:	48 c7 44 08 f8 00 00 	mov    QWORD PTR [rax+rcx*1-0x8],0x0
+    3140:	00 00 
+    3142:	48 8d 48 08          	lea    rcx,[rax+0x8]
+    3146:	48 83 e1 f8          	and    rcx,0xfffffffffffffff8
+    314a:	48 29 c8             	sub    rax,rcx
+    314d:	01 c2                	add    edx,eax
+    314f:	83 e2 f8             	and    edx,0xfffffff8
+    3152:	83 fa 08             	cmp    edx,0x8
+    3155:	72 b2                	jb     3109 <__cxa_finalize@plt+0xf99>
+    3157:	83 e2 f8             	and    edx,0xfffffff8
+    315a:	31 c0                	xor    eax,eax
+    315c:	89 c6                	mov    esi,eax
+    315e:	83 c0 08             	add    eax,0x8
+    3161:	48 89 3c 31          	mov    QWORD PTR [rcx+rsi*1],rdi
+    3165:	39 d0                	cmp    eax,edx
+    3167:	72 f3                	jb     315c <__cxa_finalize@plt+0xfec>
+    3169:	eb 9e                	jmp    3109 <__cxa_finalize@plt+0xf99>
+    316b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    3170:	89 d1                	mov    ecx,edx
+    3172:	48 c7 00 00 00 00 00 	mov    QWORD PTR [rax],0x0
+    3179:	48 c7 44 08 f8 00 00 	mov    QWORD PTR [rax+rcx*1-0x8],0x0
+    3180:	00 00 
+    3182:	48 8d 48 08          	lea    rcx,[rax+0x8]
+    3186:	48 83 e1 f8          	and    rcx,0xfffffffffffffff8
+    318a:	48 29 c8             	sub    rax,rcx
+    318d:	01 c2                	add    edx,eax
+    318f:	83 e2 f8             	and    edx,0xfffffff8
+    3192:	83 fa 08             	cmp    edx,0x8
+    3195:	0f 82 c5 fe ff ff    	jb     3060 <__cxa_finalize@plt+0xef0>
+    319b:	83 e2 f8             	and    edx,0xfffffff8
+    319e:	31 c0                	xor    eax,eax
+    31a0:	89 c6                	mov    esi,eax
+    31a2:	83 c0 08             	add    eax,0x8
+    31a5:	48 89 3c 31          	mov    QWORD PTR [rcx+rsi*1],rdi
+    31a9:	39 d0                	cmp    eax,edx

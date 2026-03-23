@@ -1,0 +1,35 @@
+{
+  "slug": "readme-pdf",
+  "title": "README.pdf",
+  "categories": [
+    "Rev"
+  ],
+  "points": 121,
+  "solves": 64,
+  "authors": [
+    "arata-nvm"
+  ],
+  "attachments": [
+    {
+      "fileName": "readme.pdf",
+      "url": "https://alpacahack-prod.s3.ap-northeast-1.amazonaws.com/1d8d14cd-2cbe-4c0a-b0de-f4aa380b308a/readme.pdf",
+      "savedAs": "readme.pdf"
+    }
+  ],
+  "flagFormat": "tkbctf{...}",
+  "description": "Please read this first.\n",
+  "descriptionJa": "\u521d\u3081\u306b\u304a\u8aad\u307f\u304f\u3060\u3055\u3044\u3002\n",
+  "remoteCommands": [],
+  "canonicalUrl": "https://alpacahack.com/ctfs/tkbctf5/challenges/readme-pdf",
+  "spawnForm": null,
+  "submitForm": {
+    "action": "/challenges/readme-pdf/submit-flag",
+    "method": "post",
+    "fields": {
+      "ctfCanonical": "tkbctf5",
+      "flag": null
+    },
+    "buttonText": "\u200b Submit"
+  },
+  "panelText": "README.pdf 121 pts (64 solves) Rev Author : arata-nvm Please read this first. readme.pdf \u200b Submit description solves"
+}

@@ -1,0 +1,93 @@
+Warning: run r2 with -e bin.cache=true to fix relocations in disassembly
+arch     x86
+baddr    0x0
+binsz    74222
+bintype  elf
+bits     64
+canary   false
+class    ELF64
+compiler GCC: (Debian 12.2.0-14+deb12u1) 12.2.0
+crypto   false
+endian   little
+havecode true
+intrp    /lib64/ld-linux-x86-64.so.2
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      true
+relocs   false
+relro    partial
+rpath    NONE
+sanitize false
+static   false
+stripped true
+subsys   linux
+va       true
+[Imports]
+nth vaddr      bind   type   lib name
+―――――――――――――――――――――――――――――――――――――
+1   0x00002030 GLOBAL FUNC       getenv
+2   0x00002040 GLOBAL FUNC       dl_iterate_phdr
+3   0x00002050 GLOBAL FUNC       free
+4   0x00000000 GLOBAL FUNC       __libc_start_main
+5   0x00000000 WEAK   NOTYPE     _ITM_deregisterTMCloneTable
+6   0x00002060 GLOBAL FUNC       puts
+7   0x00002070 GLOBAL FUNC       fread
+8   0x00002080 GLOBAL FUNC       fclose
+9   0x00002090 GLOBAL FUNC       mmap
+10  0x000020a0 GLOBAL FUNC       printf
+11  0x000020b0 GLOBAL FUNC       strcspn
+12  0x000020c0 GLOBAL FUNC       memcmp
+13  0x000020d0 GLOBAL FUNC       fgets
+14  0x000020e0 GLOBAL FUNC       calloc
+15  0x000020f0 GLOBAL FUNC       strcmp
+16  0x00000000 WEAK   NOTYPE     __gmon_start__
+17  0x00002100 GLOBAL FUNC       malloc
+18  0x00002110 GLOBAL FUNC       fflush
+19  0x00002120 GLOBAL FUNC       fseek
+20  0x00002130 GLOBAL FUNC       munmap
+21  0x00002140 GLOBAL FUNC       memmove
+22  0x00002150 GLOBAL FUNC       fopen
+23  0x00002160 GLOBAL FUNC       strtoul
+24  0x00000000 WEAK   NOTYPE     _ITM_registerTMCloneTable
+26  0x00002170 WEAK   FUNC       __cxa_finalize
+
+[Sections]
+
+nth paddr         size vaddr        vsize perm name
+―――――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x00000000     0x0 0x00000000     0x0 ---- 
+1   0x00000318    0x1c 0x00000318    0x1c -r-- .interp
+2   0x00000338    0x20 0x00000338    0x20 -r-- .note.gnu.property
+3   0x00000358    0x24 0x00000358    0x24 -r-- .note.gnu.build-id
+4   0x0000037c    0x20 0x0000037c    0x20 -r-- .note.ABI-tag
+5   0x000003a0    0x30 0x000003a0    0x30 -r-- .gnu.hash
+6   0x000003d0   0x2a0 0x000003d0   0x2a0 -r-- .dynsym
+7   0x00000670   0x123 0x00000670   0x123 -r-- .dynstr
+8   0x00000794    0x38 0x00000794    0x38 -r-- .gnu.version
+9   0x000007d0    0x30 0x000007d0    0x30 -r-- .gnu.version_r
+10  0x00000800   0xca8 0x00000800   0xca8 -r-- .rela.dyn
+11  0x000014a8   0x1e0 0x000014a8   0x1e0 -r-- .rela.plt
+12  0x00002000    0x17 0x00002000    0x17 -r-x .init
+13  0x00002020   0x150 0x00002020   0x150 -r-x .plt
+14  0x00002170     0x8 0x00002170     0x8 -r-x .plt.got
+15  0x00002180  0x1630 0x00002180  0x1630 -r-x .text
+16  0x000037b0     0x9 0x000037b0     0x9 -r-x .fini
+17  0x00004000  0xc718 0x00004000  0xc718 -r-- .rodata
+18  0x00010718    0x64 0x00010718    0x64 -r-- .eh_frame_hdr
+19  0x00010780   0x27c 0x00010780   0x27c -r-- .eh_frame
+20  0x000115f0     0x8 0x000115f0     0x8 -rw- .init_array
+21  0x000115f8     0x8 0x000115f8     0x8 -rw- .fini_array
+22  0x00011600   0x7d0 0x00011600   0x7d0 -rw- .data.rel.ro
+23  0x00011dd0   0x1e0 0x00011dd0   0x1e0 -rw- .dynamic
+24  0x00011fb0    0x28 0x00011fb0    0x28 -rw- .got
+25  0x00011fe8    0xb8 0x00011fe8    0xb8 -rw- .got.plt
+26  0x000120a0    0x10 0x000120a0    0x10 -rw- .data
+27  0x000120b0     0x0 0x000120c0    0x48 -rw- .bss
+28  0x000120b0    0x27 0x00000000    0x27 ---- .comment
+29  0x000120d7   0x117 0x00000000   0x117 ---- .shstrtab
+

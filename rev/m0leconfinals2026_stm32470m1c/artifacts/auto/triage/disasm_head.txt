@@ -1,0 +1,3 @@
+
+/home/al/Downloads/CTF/m0leconfinals2026/rev/STM32470M1C/prototype:     file format elf32-little
+

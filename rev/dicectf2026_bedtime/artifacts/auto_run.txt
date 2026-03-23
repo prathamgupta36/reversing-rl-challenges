@@ -1,0 +1,4 @@
+timestamp: 2026-03-07T17:47:30Z
+target: bedtime
+outdir: artifacts
+ghidra_status: completed

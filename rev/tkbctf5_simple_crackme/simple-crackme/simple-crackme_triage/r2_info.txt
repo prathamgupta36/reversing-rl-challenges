@@ -1,0 +1,79 @@
+arch     x86
+baddr    0x400000
+binsz    12890
+bintype  elf
+bits     64
+canary   true
+class    ELF64
+compiler GCC: (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+crypto   false
+endian   little
+havecode true
+intrp    /lib64/ld-linux-x86-64.so.2
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      false
+relocs   false
+relro    no
+rpath    NONE
+sanitize false
+static   false
+stripped true
+subsys   linux
+va       true
+[Imports]
+nth vaddr      bind   type   lib name
+―――――――――――――――――――――――――――――――――――――
+1   0x00000000 GLOBAL FUNC       __libc_start_main
+2   0x00401170 GLOBAL FUNC       fopencookie
+3   0x004010f0 GLOBAL FUNC       puts
+4   0x00401100 GLOBAL FUNC       fclose
+5   0x00401110 GLOBAL FUNC       strlen
+6   0x00401120 GLOBAL FUNC       __stack_chk_fail
+7   0x00401130 GLOBAL FUNC       strcspn
+8   0x00401140 GLOBAL FUNC       fgets
+9   0x00401150 GLOBAL FUNC       syscall
+10  0x00000000 WEAK   NOTYPE     __gmon_start__
+11  0x00401160 GLOBAL FUNC       access
+12  0x004010e0 GLOBAL FUNC       fopen
+13  0x00401180 GLOBAL FUNC       perror
+
+[Sections]
+
+nth paddr        size vaddr       vsize perm name
+―――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x00000000    0x0 0x00000000    0x0 ---- 
+1   0x00000318   0x1c 0x00400318   0x1c -r-- .interp
+2   0x00000338   0x30 0x00400338   0x30 -r-- .note.gnu.property
+3   0x00000368   0x24 0x00400368   0x24 -r-- .note.gnu.build-id
+4   0x0000038c   0x20 0x0040038c   0x20 -r-- .note.ABI-tag
+5   0x000003b0   0x1c 0x004003b0   0x1c -r-- .gnu.hash
+6   0x000003d0  0x150 0x004003d0  0x150 -r-- .dynsym
+7   0x00000520   0xa7 0x00400520   0xa7 -r-- .dynstr
+8   0x000005c8   0x1c 0x004005c8   0x1c -r-- .gnu.version
+9   0x000005e8   0x40 0x004005e8   0x40 -r-- .gnu.version_r
+10  0x00000628   0x30 0x00400628   0x30 -r-- .rela.dyn
+11  0x00000658  0x108 0x00400658  0x108 -r-- .rela.plt
+12  0x00001000   0x1b 0x00401000   0x1b -r-x .init
+13  0x00001020   0xc0 0x00401020   0xc0 -r-x .plt
+14  0x000010e0   0xb0 0x004010e0   0xb0 -r-x .plt.sec
+15  0x00001190  0x40b 0x00401190  0x40b -r-x .text
+16  0x000015b4    0xd 0x004015b4    0xd -r-x .fini
+17  0x00002000   0x3c 0x00402000   0x3c -r-- .rodata
+18  0x0000203c   0x5c 0x0040203c   0x5c -r-- .eh_frame_hdr
+19  0x00002098  0x1a8 0x00402098  0x1a8 -r-- .eh_frame
+20  0x00002df8    0x8 0x00403df8    0x8 -rw- .init_array
+21  0x00002e00    0x8 0x00403e00    0x8 -rw- .fini_array
+22  0x00002e08  0x180 0x00403e08  0x180 -rw- .dynamic
+23  0x00002fd8   0x10 0x00403fd8   0x10 -rw- .got
+24  0x00002fe8   0x70 0x00403fe8   0x70 -rw- .got.plt
+25  0x00003060   0xc0 0x00404060   0xc0 -rw- .data
+26  0x00003120    0x0 0x00404120    0x8 -rw- .bss
+27  0x00003120   0x2b 0x00000000   0x2b ---- .comment
+28  0x0000314b  0x10f 0x00000000  0x10f ---- .shstrtab
+
